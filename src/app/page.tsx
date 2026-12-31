@@ -5,7 +5,7 @@ import { sql } from "@/lib/db";
 export const dynamic = "force-dynamic";
 
 const tiles = [
-  { href: "/jobs", title: "Jobs", detail: "Open, create, and identify a job" },
+  { href: "/jobs", title: "Jobs", detail: "Open a job and review its details" },
   { href: "/jobs", title: "Job Information", detail: "Bid date, estimator, status, office" },
   { href: "/tables/materials", title: "Materials", detail: "Materials and vendor costs" },
   { href: "/tables/labor", title: "Labor", detail: "Labor and labor-area rates" },

@@ -266,6 +266,13 @@ table.data th {
   font-weight: 600;
 }
 
+table.data td .cell {
+  display: block;
+  min-width: 72px;
+  padding: 7px 8px;
+  color: var(--ink);
+}
+
 table.data td input {
   width: 100%;
   min-width: 72px;
@@ -285,7 +292,8 @@ table.data td input:focus {
 }
 
 table.data tr.selected { background: var(--yellow); }
-table.data tr.selected td input { color: var(--black); }
+table.data tr.selected td input,
+table.data tr.selected td .cell { color: var(--black); }
 
 .form-grid {
   display: grid;

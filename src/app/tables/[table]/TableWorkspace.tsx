@@ -25,7 +25,7 @@ export function TableWorkspace({
   return (
     <div>
       <p className="note">
-        Blank cells stay blank. Edit a cell and leave it to save. Vendor costs, area rates,
+        This view is read-only. Blank cells stay blank. Vendor costs, area rates,
         and detail lines open from the selected row.
       </p>
       <DataGrid

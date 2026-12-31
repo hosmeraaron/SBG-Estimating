@@ -22,7 +22,7 @@ export default async function BidItemsPage({ params }: { params: Promise<{ id: s
         jobId={id}
         kind="bid-items"
         columns={columns}
-        note="No bid-item lines were captured as a rate file. Add the job lines here. Company material, labor, and equipment rates stay in the company tables."
+        note="No bid-item lines were captured as a rate file, so this grid is empty. Company material, labor, and equipment rates stay in the company tables."
       />
     </AppShell>
   );

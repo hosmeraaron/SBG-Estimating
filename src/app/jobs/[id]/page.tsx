@@ -9,7 +9,7 @@ export default async function JobInformationPage({
 }) {
   const { id } = await params;
   return (
-    <AppShell title="Job Information" subtitle="Edit the job and save.">
+    <AppShell title="Job Information" subtitle="Job details for this bid.">
       <JobNav jobId={id} />
       <JobInformationForm jobId={id} />
     </AppShell>
