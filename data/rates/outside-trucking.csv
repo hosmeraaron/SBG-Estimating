@@ -1,0 +1,32 @@
+group,code,description,um,id_no,vendor_row_count
+ACH,CMH,Cold Mix Haul,HR,,1
+ACH,HMH,Hot Mix Haul,HR,,1
+ACH,TRR-SC,Seal Coat Trailer Rental,LS,,1
+AGGH,AH,Agg Haul,HR,,1
+AGGH,STR-TN,Strippings Off Haul - Per Ton,TN,,1
+EH,HKR,Haul K-Rail,LD,,1
+MILL,"14""","14"" Mil",WEEK,,1
+MILL,"20""","20"" Mill",WEEK,,1
+PLD,BDOH,Building Debris Offhaul,LD,,2
+PLD,BIO,Bioswale Soil,LD,,1
+PLD,BRICK,Brick Offhaul,LD,,1
+PLD,COH,Concrete/AC Offhaul,LD,,4
+PLD,GW,Green Waste Load,LD,,4
+PLD,LIME,Contaminated Soil,LD,,1
+PLD,MISC,Nathan Bldg Mat,LD,,1
+PLD,MISCOH,Miscellaneous Off Haul,LD,,1
+PLD,SOH,Dirt Offhaul,LD,,6
+PLD,STRP,Strippings Offhaul,LD,,4
+PLDI,FILL,Fill Dirt Budget,LD,,1
+TRKS,10WH,10 Wheeler Haul,HR,,1
+TRKS,40FB,40 Foot Flatbed,HR,,1
+TRKS,BOB,Bobtail,HR,,1
+TRKS,BOB-PW,Bobtail - Prevailing Wage,HR,,1
+TRKS,BRM,Sweeper Truck,HR,,1
+TRKS,DBBM,Double-Bottom Dump,HR,,3
+TRKS,DBBM-PW,Double Bottom Dump - Prevailing Wage,HR,,1
+TRKS,ED,End Dump,HR,,1
+TRKS,LB,Low Bed Truck,HR,,1
+TRKS,S10,Super 10,HR,,7
+TRKS,S10-PW,Super 10 - Prevailing Wage,HR,,3
+TRKS,TRSF-PW,Transfer Truck - Prevailing Wage,HR,,1

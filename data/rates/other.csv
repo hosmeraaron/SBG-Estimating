@@ -1,0 +1,233 @@
+index,group,code,description,um,id_no,vendor_row_count
+001,EH,BEH,Buggy Equipment Haul,EA,,1
+002,EH,LEH,Large Equipment Haul,EA,,1
+003,EH,MEH,Medium Equipment Haul,EA,,1
+004,EH,SEH,Small Equipment Haul,EA,,1
+005,EH,TEH,Tiny Equipment Haul,EA,,1
+006,EH,XLEH,Extra Large Equipment Haul,EA,,2
+007,MISC,SP,Sign Post,EA,,1
+008,MOB,B&R,Base & Rover,MO,,1
+009,MOB,BLDMDL,Build Model,LS,,1
+010,MOB,EPERM,Encroachment Permit,LS,,1
+011,MOB,GC,Grade Control,MO,,1
+012,MOB,MOB,Lump Sum Mob,EA,,1
+013,MOB,PP,Porta Potty,MO,,3
+014,MOB,SSLA,Soil Sampling & Lab Analysis,LS,,2
+015,MOB,SVYSTK,Survey Staking,DAY,,1
+016,MOB,WMTR,Water Meter,LS,,1
+017,OH,AF,Air Fare,EA,,0
+018,OH,CF,Cellular Phone,MO,,1
+019,OH,CPM,"Cpm, Submittals, Monthy Updates",LS,,0
+020,OH,FU,Fuel,EA,,1
+021,OH,HJF,HJ Field,MO,,1
+022,OH,L,Motel Room (1 Room Per Night),EA,,1
+023,OH,LD,Liquidated Damages,DAY,,0
+024,OH,MIC,Move In Costs,EA,,0
+025,OH,MISC-OH,Misc Overhead,LS,,1
+026,OH,OFR,Office Furniture Rental,LS,,0
+027,OH,OR,Office Rent,LS,,1
+028,OH,PL,Pre-Lien,EA,,1
+029,OH,S&B,Sign And Barricades,LS,,0
+030,OH,SBG-M,South Bay Grading Managment Support,LS,,1
+031,OH,ST,Small Tools,EA,,2
+032,OH,WOS,Wavier Of Suborgation,EA,,0
+033,OH,YR,Yard Rent,MO,,0
+034,T&DF,ACDF,Asphalt Dump Fees,LD,,8
+035,T&DF,C1SDF,Class I Soil Dump Fees,LD,,2
+036,T&DF,C2SDF,Class II Soil Dump Fees,LS,,2
+037,T&DF,GDF,General Dump Fees,EA,,2
+038,T&DF,GENDEL,"Delivery, General",LS,,6
+039,T&DF,GWDF,Green Waste Dump Fees,LD,,1
+040,T&DF,PCCDF,Concrete Dump Fees,LD,,5
+041,T&DF,PCCRTN,Concrete Partial Return Fee,LD,,3
+042,T&DF,RCPD,RCP Delivery,LS,,1
+043,T&DF,SDF,Soil Dump Fees,LD,,2
+044,T&DF,STLD,Short Load,LD,,3
+045,T&DF,STRPSF,Strippings Dump Fees,LD,,2
+046,T&DF,SWDF,Solid Waste Dump Fees,LD,,1
+047,TC,LKR,Load K-Rail,LS,,1
+048,UG,CHL,Disinfect,EA,,1
+049,ZBONDS,GB,Guaranty Bond For 3 Years,EA,,0
+050,ZCASING,BSBF,Blow Sand Backfill,CY,,0
+051,ZCASING,IEP,Injection Equipment & Personnel,DAY,,0
+052,ZCASING,PG,Pressure Grout Annular Space,CY,,0
+053,ZCATHODE,CTER,Cathodic Testing Equipment Rental,EA,,0
+054,ZCATHODE,CTERWT,Cathodic Testing Equipment Rental W/Training,LS,,0
+055,ZCORING,12CD,"12"" Core For 10"" Pipe",EA,,0
+056,ZCORING,12PC,"Manhole Core For 12"" Pipe",EA,,0
+057,ZCORING,14CD,"14"" Core For 12"" Pipe",EA,,0
+058,ZCORING,16CD,"16"" X 6"" Core For 12"" Pipe",EA,,0
+059,ZCORING,20CD,"20"" Core For 18"" VCP Pipe",EA,,0
+060,ZCORING,20X1.5CC,"20"" X 18"" Thick Conc Core",EA,,0
+061,ZCORING,34CD,"34"" Core For 30"" Pipe",EA,,0
+062,ZCORING,6CD,"6"" X 1'.2"" Thick Core Drill",EA,,0
+063,ZCORING,8CD,"8"" Core Drill",EA,,0
+064,ZDUMP,POT,Pump Out Septic Tanks,EA,,0
+065,ZENG.,BLT,Biologist Eng.,HR,,0
+066,ZENG.,ESCP,Environmental Mitigation Control,EA,,0
+067,ZENG.,SEC,Shoring Engineer,EA,,0
+068,ZENG.,TA,Tree Arborist,DAY,,0
+069,ZFEES,BL,Business License,EA,,0
+070,ZFEES,COMPTST,Compaction Testing,LS,,1
+071,ZFEES,CTI,Caltran Inspection Cost W/ Pickup,DAY,,0
+072,ZFEES,CWP,Construction Water Permit,LS,,0
+073,ZFEES,DC,Delivery Charges,EA,,0
+074,ZFEES,DF,Dump Fee,LD,,0
+075,ZFEES,DFACP,Dump Fees For ACP,CY,,0
+076,ZFEES,DFOS,Dump Fee Over Sized Asphalt And Concrete,LD,,0
+077,ZFEES,EP,Encroachment Permit,EA,,0
+078,ZFEES,HEPF,Hold Existing Pole Fee Pg&E,DAY,,0
+079,ZFEES,ID,Insurance Deductible,EA,,0
+080,ZFEES,ISF,Inspection Fees,HR,,0
+081,ZFEES,MT&PGSC,Monthly Telephone And Pge Charges,MO,,0
+082,ZFEES,OTF,City Hot Tap Fee,EA,,0
+083,ZFEES,PF,Permit Fees,EA,,0
+084,ZFEES,PGE,PGE Hook-Up Cost,EA,,0
+085,ZFEES,PHU,Phone Hook-Up Fees,EA,,0
+086,ZFEES,POC,Plant Opening Charges,EA,,0
+087,ZFEES,POCA,Plant Opening Charges For Agg.,HR,,0
+088,ZFEES,POCFA,Plant Opening Charges For Asphalt,HR,,0
+089,ZFEES,PRC,Printing Cost And Set-Up,EA,,0
+090,ZFEES,PW,Purchase Water,LF,,0
+091,ZFEES,PWCF,Purchase Water By Cubic Foot,CF,,0
+092,ZFEES,PWGAL,Purchase Water Per Gal,GAL,,0
+093,ZFEES,RI,Railroad Insurance,LS,,0
+094,ZFEES,RP,Relocate Pole,EA,,0
+095,ZFEES,RWQBP,Regional Water Quality Control Board Permit,EA,,0
+096,ZFEES,SL,Short Load Charge,EA,,0
+097,ZFEES,SWP,Special Wide Load Permit,EA,,0
+098,ZFEES,WDP,Well Destruction Permit,LS,,0
+099,ZFEES,WMC,Water Meter Charge,EA,,0
+100,ZHAUL,3/8MHFBR,"3/8"" Minus From Butter Rock & Gravel",TN,,0
+101,ZHAUL,3/8MHFWB,"3/8"" Minus From West Butte",TN,,0
+102,ZHAUL,3DRHFT,"3"" Drain Rock Haul From Teichert Perkins",TN,,0
+103,ZHAUL,ABH,Class 2 Ab Haul,TN,,0
+104,ZHAUL,ABHFCC,Ab Haul From Cache Creek,TN,,0
+105,ZHAUL,ABHFH,Ab Haul From Harbor Sand & Gravel,TN,,0
+106,ZHAUL,ABHFHB,Ab Class2 Haul From Hansen Brothers,TN,,0
+107,ZHAUL,ABHFSC,Ab Haul From Solano Concrete,TN,,0
+108,ZHAUL,ABHFT,Ab Class 2 Haul Form Teichert,TN,,0
+109,ZHAUL,ABHFTEG,Ab Haul From Teichert To Elk Grove,TN,,0
+110,ZHAUL,ABHFTTWS,Agg. Base Haul From Teichert Perkins To West Sac.,TN,,0
+111,ZHAUL,ACH,"AC Hot Mix 1/2"" Haul",TN,,0
+112,ZHAUL,ACHFT,Ac Haul Form Teichert,TN,,0
+113,ZHAUL,BFSHFCL,Backfill Sand From Cl Lava,TN,,0
+114,ZHAUL,BFSHFPSG,Backfill Sand Haul From Patterson Sand & Gravel,TN,,0
+115,ZHAUL,BFSHFS,Backfill Sand Haul From Solano,TN,,0
+116,ZHAUL,BFSHFTC,Backfill Sand Haul From Thomas Creek,TN,,0
+117,ZHAUL,BLSH,Blow Sand Haul,CY,,0
+118,ZHAUL,CHFGMB,Clay Haul From Gladding McBean,TN,,0
+119,ZHAUL,CL2ABHFB,Cl 2 Ab Haul From Butte Rock & Gravel,TN,,0
+120,ZHAUL,CMH,Cold Mix Haul,TN,,0
+121,ZHAUL,CRH,Crush Rock Haul,TN,,0
+122,ZHAUL,CRHFAK,Crush Rock Haul From A And K,TN,,0
+123,ZHAUL,CRHFHB,Crush Rock Haul From Hansen Brothers,TN,,0
+124,ZHAUL,CRHFPSG,Crush Rock Haul From Patterson Sand & Gravel,TN,,0
+125,ZHAUL,CRHFT,Crush Rock Haul Form Teichert,TN,,0
+126,ZHAUL,CRHFTEG,Crush Rock Haul From Teichert Perkins To Elk Grove,TN,,0
+127,ZHAUL,CRHFW,Crush Rock Haul From Western,TN,,0
+128,ZHAUL,CSH,Cobble Stone Haul,TN,,0
+129,ZHAUL,DH,Backfill Dirt Haul (Native),TN,,0
+130,ZHAUL,DHI,Backfill Dirt Haul (Imported),TN,,0
+131,ZHAUL,EDTD,End Dump Truck Day,DAY,,0
+132,ZHAUL,EDTH,End Dump Truck Hour,HR,,0
+133,ZHAUL,HMH,Hot Mix Haul,TN,,0
+134,ZHAUL,HMHFB,Hot Mix Haul From Baldwin,TN,,0
+135,ZHAUL,LB,Low Bed Truck,HR,,0
+136,ZHAUL,MSH,Media Sand Haul,TN,,0
+137,ZHAUL,NFHFAK,Native Fines Haul From A And K,TN,,0
+138,ZHAUL,NTH,Nevada Train Haul Carson City,TN,,0
+139,ZHAUL,OH,Off Haul,CY,,0
+140,ZHAUL,P209H,P-209 Haul,TN,,0
+141,ZHAUL,PBSHFCL,Pipe Bedding Sand From Cl Lava,TN,,0
+142,ZHAUL,PBSHFT,Pipe Bedding Sand From Teichert,TN,,0
+143,ZHAUL,PC,Pilot Car,HR,,0
+144,ZHAUL,PGH,Pea Gravel Haul,TN,,0
+145,ZHAUL,PMH,Permeable Material Haul,CY,,0
+146,ZHAUL,PRH,Pit Run Haul,TN,,0
+147,ZHAUL,QFH,Qurrey Fine Haul,TN,,0
+148,ZHAUL,RABH,"Recylced 3/4"" Base Rock Haul",TN,,0
+149,ZHAUL,RRHFPQ,Rip Rap Haul From Parks Quarry,TN,,0
+150,ZHAUL,RSPH,Rock Slope Protection Haul,TN,,0
+151,ZHAUL,SBFH,Structure Backfill Haul,TN,,0
+152,ZHAUL,WSHFRC,Wash Sand Haul From Robinson Const.,TN,,0
+153,ZHAUL,WSHFS,Wash Sand Haul From Solano,TN,,0
+154,ZHAUL,WSHFVR,Wash Sand Haul From Valley Rock,TN,,0
+155,ZINSUR,AR,All Risk Insurance,LS,,0
+156,ZINSUR,ARRI,Add. Rail Road Insurance,EA,,0
+157,ZINSUR,HMI,Haz. Mat Insurance,EA,,0
+158,ZINSUR,JSMI,Job Site Material Insurance,LS,,0
+159,ZMH,60PVCW,"60"" Pvc Weld",EA,,0
+160,ZMH,84PVCW,"84"" Pvc Weld",EA,,0
+161,ZMH,MHJW,Manhole PVC Joint Weld,EA,,0
+162,ZMISC,AC,Advertising Cost,EA,,0
+163,ZMISC,BOOM,20' Boom Extension For 235D,MO,,0
+164,ZMISC,FGW,Fiber Glass Work,EA,,0
+165,ZMISC,FREIGHT,Freight For Shipping,EA,,0
+166,ZMISC,MOW,Tractor W/ Mower,DAY,,0
+167,ZMISC,PUSET,Pump Setup,LS,,1
+168,ZMISC,REDHP,Red Fire Hydrant Paint,GAL,,0
+169,ZMISC,TRP,5-Foot by 10-Foot Steel Crossing Road Plate,HR,,1
+170,ZPERMITS,H2ODP,Water Disposal Permits,EA,,0
+171,ZPLAN,SWPPP,Stormwater Pollution Prevention,LS,,0
+172,ZPUMPING,PSIC,Pump Surrly In Culvert,CY,,0
+173,ZRISERS,C&R,Concrete And Risers,EA,,0
+174,ZSAWING,12CS,"12"" Conc. Sawing",LF,,0
+175,ZSAWING,12X6ACOC,"12"" Ac Over 6"" Concrete Sawing",LF,,0
+176,ZSAWING,2AC,"2"" Asphalt Cut",LF,,0
+177,ZSAWING,32X4AFS,"32"" Long  X 4"" Deep Asphalt Flat Saw",EA,,0
+178,ZSAWING,3X3DWC,"3"" X 3' De-Water Well Cutt 4""",EA,,0
+179,ZSAWING,4AC06CS,"4"" Asphalt Over 6"" Of Concrete Sawing",LF,,0
+180,ZSAWING,4ACLC,"4"" Deep Asphalt Lateral Cuts",LF,,0
+181,ZSAWING,4CS,"4"" Deep Concrete Sawing",LF,,0
+182,ZSAWING,4X12ACTB,"4"" Of Ac On 12"" Of Conc.Treated Base",LF,,0
+183,ZSAWING,5AC09CS,"5"" Deep Aasphalt Over 9"" Of Concrete Sawing",LF,,0
+184,ZSAWING,5ACLC,"5"" Deep Asphalt Lateral Cut",LF,,0
+185,ZSAWING,6AC06CR,"6"" Asphalt Over 6"" Of Cobble Rock",LF,,0
+186,ZSAWING,6CS,"6"" Concrete Sawing",LF,,0
+187,ZSAWING,6X15CDW,"6"" Deep  X 15' Long Concrete Driveway Cut",EA,,0
+188,ZSAWING,6X4SWC,"6"" Deep X 4' Long Side Walk Cut",EA,,0
+189,ZSAWING,8AC06CS,"8"" Asphalt Over 6"" Of Concrete Sawing",LF,,0
+190,ZSAWING,8CLC,"8""  Deep Conc Lateral Cut",LF,,0
+191,ZSAWING,96EC,"96"" End Cut",EA,,0
+192,ZSAWING,ACS10,"10"" Asphalt Sawing",LF,,0
+193,ZSAWING,ACS12,"12"" Asphalt Sawing",LF,,0
+194,ZSAWING,ACS3,"3""  Asphalt  Sawing",LF,,0
+195,ZSAWING,ACS4,"4"" Asphalt Sawing",LF,,0
+196,ZSAWING,ACS6,"6"" Asphalt Sawing",LF,,0
+197,ZSAWING,ACS8,"8"" AC SAWING",LF,,0
+198,ZSAWING,ASBTH,Asphalt Sawing By The Hour,HR,,0
+199,ZSAWING,AW,Additional  Work,LS,,0
+200,ZSAWING,CGSSW,"Curb, Gutter & Sidewalk Cuts",EA,,0
+201,ZSAWING,CGC,Curb And Gutter Saw Cut,EA,,0
+202,ZSAWING,DIC,Drain Inlet Cut,EA,,0
+203,ZSAWING,HCRC,Handicap Ramp Cut,EA,,0
+204,ZSAWING,MBC,Meter Box Concrete Sawing,EA,,0
+205,ZSEWING,SF,SEW ENG. FABRIC,SQYD,,0
+206,ZSTAKING,CS,Construction Staking,LS,,0
+207,ZSTAKING,CSLF,Construction Staking,LF,,0
+208,ZSTAKING,CSS800',Construction Staking Sewer Main 800',LF,,0
+209,ZSTAKING,LEU,Locate Existing Utilities,LS,,0
+210,ZSTAKING,LSS,Lift Station Staking,LS,,0
+211,ZTAPPING,10HT,"10"" Hot Tap",EA,,0
+212,ZTAPPING,12HT,"12"" Hot Tap",EA,,0
+213,ZTAPPING,16HT,"16"" Hot Tap",EA,,0
+214,ZTAPPING,1HT,"1"" Hot Tap",EA,,0
+215,ZTAPPING,24HT,"24"" Hot Tap",EA,,0
+216,ZTAPPING,2HT,"2"" Hot Tap",EA,,0
+217,ZTAPPING,3HT,"3"" Hot Tap",EA,,0
+218,ZTAPPING,4CT,"4"" Cold Tap",EA,,0
+219,ZTAPPING,4HT,"4"" Hot Tap",EA,,0
+220,ZTAPPING,6HT,"6"" Hot Tap",EA,,0
+221,ZTAPPING,8HT,"8"" Hot Tap",EA,,0
+222,ZTESTING,BFPT,Backflow Preventor Tester,HR,,0
+223,ZTESTING,BWT,Bacteriological Water Test,LS,,0
+224,ZTESTING,CMST,Corrosion Monitoring System Test,HR,,0
+225,ZTESTING,F&CSL,Flush And Clean Sewer Line,LF,,0
+226,ZTESTING,LPT,Lead Paint Testing,EA,,0
+227,ZTESTING,RGTM,Radiographic Test Method,EA,,0
+228,ZTESTING,STC,Soil Testing Compaction,EA,,0
+229,ZTESTING,THW,Treat Haz Mat. Water,LS,,0
+230,ZTREETR,24BTT,"24"" And Bigger Tree Trim",EA,,0
+231,ZTREETR,CA,Certified Arborist,HR,,0
+232,ZTRUCKS,HFT,Hydro Flush Truck,HR,,0

@@ -1,0 +1,703 @@
+code,description,eqpt_area,hourly_rate_by_day,tax_rate,fuel,fuel_usage,fuel_unit_cost,fuel_hourly_cost,oil,oil_usage,oil_unit_cost,oil_hourly_cost,owned,vendor_code,header_vendor
+04KE,4K Excavator (301 Size),02-WEEK,25.00,,D,1.87,6.00,11.22,,,,0.00,No,CAT,Cat Rental Equipment
+04KE,4K Excavator (301 Size),01-DAY,,,D,1.87,6.00,11.22,,,,0.00,No,CAT,Cat Rental Equipment
+04KE,4K Excavator (301 Size),03-MONTH,14.85,,D,1.87,6.00,11.22,,,,0.00,No,CAT,Cat Rental Equipment
+04KE,4K Excavator (301 Size),ABR,,,D,1.87,6.00,11.22,,,,0.00,No,CAT,Cat Rental Equipment
+04KE,4K Excavator (301 Size),CA,23.25,,D,1.87,6.00,11.22,,,,0.00,No,CAT,Cat Rental Equipment
+04KE,4K Excavator (301 Size),CB,18.75,,D,1.87,6.00,11.22,,,,0.00,No,CAT,Cat Rental Equipment
+04KE-E,Electric 4K Excavator,02-WEEK,150.00,,,,,0.00,,,,0.00,No,,
+04KE-E,Electric 4K Excavator,01-DAY,,,,,,0.00,,,,0.00,No,,
+04KE-E,Electric 4K Excavator,03-MONTH,,,,,,0.00,,,,0.00,No,,
+04KE-E,Electric 4K Excavator,ABR,,,,,,0.00,,,,0.00,No,,
+04KE-E,Electric 4K Excavator,CA,,,,,,0.00,,,,0.00,No,,
+04KE-E,Electric 4K Excavator,CB,,,,,,0.00,,,,0.00,No,,
+112KE,112K Excavator (470 Size),02-WEEK,150.00,,,20.00,6.00,120.00,,,,0.00,No,,
+112KE,112K Excavator (470 Size),01-DAY,,,,,,0.00,,,,0.00,No,,
+112KE,112K Excavator (470 Size),03-MONTH,,,,,,0.00,,,,0.00,No,,
+112KE,112K Excavator (470 Size),ABR,,,,,,0.00,,,,0.00,No,,
+112KE,112K Excavator (470 Size),CA,,,,,,0.00,,,,0.00,No,,
+112KE,112K Excavator (470 Size),CB,,,,,,0.00,,,,0.00,No,,
+12KE,12K Excavator (305 Size),02-WEEK,39.00,,D,2.50,6.00,15.00,,,,0.00,No,CAT,Cat Rental Equipment
+12KE,12K Excavator (305 Size),01-DAY,,,D,2.50,6.00,15.00,,,,0.00,No,CAT,Cat Rental Equipment
+12KE,12K Excavator (305 Size),03-MONTH,19.71,,D,2.50,6.00,15.00,,,,0.00,No,CAT,Cat Rental Equipment
+12KE,12K Excavator (305 Size),ABR,,,D,2.50,6.00,15.00,,,,0.00,No,CAT,Cat Rental Equipment
+12KE,12K Excavator (305 Size),CA,36.27,,D,2.50,6.00,15.00,,,,0.00,No,CAT,Cat Rental Equipment
+12KE,12K Excavator (305 Size),CB,29.25,,D,2.50,6.00,15.00,,,,0.00,No,CAT,Cat Rental Equipment
+14B,14' Blade,02-WEEK,157.00,,D,6.25,6.00,37.50,,,,0.00,No,CAT,Cat Rental Equipment
+14B,14' Blade,01-DAY,,,D,6.25,6.00,37.50,,,,0.00,No,CAT,Cat Rental Equipment
+14B,14' Blade,03-MONTH,85.00,,D,6.25,6.00,37.50,,,,0.00,No,CAT,Cat Rental Equipment
+14B,14' Blade,ABR,,,D,4.25,6.00,25.50,,,,0.00,No,CAT,Cat Rental Equipment
+14B,14' Blade,CA,146.01,,D,6.25,6.00,37.50,,,,0.00,No,CAT,Cat Rental Equipment
+14B,14' Blade,CB,117.75,,D,6.25,6.00,37.50,,,,0.00,No,CAT,Cat Rental Equipment
+16B,16' Blade,02-WEEK,230.00,,,,,0.00,,,,0.00,No,,
+16B,16' Blade,01-DAY,,,,,,0.00,,,,0.00,No,,
+16B,16' Blade,03-MONTH,,,,,,0.00,,,,0.00,No,,
+16B,16' Blade,ABR,,,,,,0.00,,,,0.00,No,,
+16B,16' Blade,CA,,,,,,0.00,,,,0.00,No,,
+16B,16' Blade,CB,,,,,,0.00,,,,0.00,No,,
+16CSAW,"16"" Gas Cutoff Saw",02-WEEK,12.50,,,,,0.00,,,,0.00,No,,
+16CSAW,"16"" Gas Cutoff Saw",01-DAY,,,,,,0.00,,,,0.00,No,,
+16CSAW,"16"" Gas Cutoff Saw",03-MONTH,,,,,,0.00,,,,0.00,No,,
+16CSAW,"16"" Gas Cutoff Saw",ABR,,,,,,0.00,,,,0.00,No,,
+16CSAW,"16"" Gas Cutoff Saw",CA,,,,,,0.00,,,,0.00,No,,
+16CSAW,"16"" Gas Cutoff Saw",CB,,,,,,0.00,,,,0.00,No,,
+185CFM,185 CFM Air Compressor,02-WEEK,7.50,,,,,0.00,,,,0.00,No,,
+185CFM,185 CFM Air Compressor,01-DAY,,,,,,0.00,,,,0.00,No,,
+185CFM,185 CFM Air Compressor,03-MONTH,,,,,,0.00,,,,0.00,No,,
+185CFM,185 CFM Air Compressor,ABR,,,,,,0.00,,,,0.00,No,,
+185CFM,185 CFM Air Compressor,CA,,,,,,0.00,,,,0.00,No,,
+185CFM,185 CFM Air Compressor,CB,,,,,,0.00,,,,0.00,No,,
+185CFM-H,185 CFM Comp W/ Hammer,02-WEEK,43.75,,,,,0.00,,,,0.00,No,,
+185CFM-H,185 CFM Comp W/ Hammer,01-DAY,,,,,,0.00,,,,0.00,No,,
+185CFM-H,185 CFM Comp W/ Hammer,03-MONTH,,,,,,0.00,,,,0.00,No,,
+185CFM-H,185 CFM Comp W/ Hammer,ABR,,,,,,0.00,,,,0.00,No,,
+185CFM-H,185 CFM Comp W/ Hammer,CA,,,,,,0.00,,,,0.00,No,,
+185CFM-H,185 CFM Comp W/ Hammer,CB,,,,,,0.00,,,,0.00,No,,
+1SP-8X10,"1"" Steel Plates - 8' X 10'",02-WEEK,1.85,,,,,0.00,,,,0.00,No,,
+1SP-8X10,"1"" Steel Plates - 8' X 10'",01-DAY,1.30,,,,,0.00,,,,0.00,No,,
+1SP-8X10,"1"" Steel Plates - 8' X 10'",03-MONTH,1.85,,,,,0.00,,,,0.00,No,,
+1SP-8X10,"1"" Steel Plates - 8' X 10'",ABR,,,,,,0.00,,,,0.00,No,,
+1SP-8X10,"1"" Steel Plates - 8' X 10'",CA,,,,,,0.00,,,,0.00,No,,
+1SP-8X10,"1"" Steel Plates - 8' X 10'",CB,,,,,,0.00,,,,0.00,No,,
+1SP-8X20,"1"" Steel Plates - 8' X 20'",02-WEEK,2.75,,,,,0.00,,,,0.00,No,,
+1SP-8X20,"1"" Steel Plates - 8' X 20'",01-DAY,1.95,,,,,0.00,,,,0.00,No,,
+1SP-8X20,"1"" Steel Plates - 8' X 20'",03-MONTH,2.75,,,,,0.00,,,,0.00,No,,
+1SP-8X20,"1"" Steel Plates - 8' X 20'",ABR,,,,,,0.00,,,,0.00,No,,
+1SP-8X20,"1"" Steel Plates - 8' X 20'",CA,,,,,,0.00,,,,0.00,No,,
+1SP-8X20,"1"" Steel Plates - 8' X 20'",CB,,,,,,0.00,,,,0.00,No,,
+20K,20K Dozer With Cab,02-WEEK,63.00,,D,5.00,6.00,30.00,,,,0.00,No,CAT,Cat Rental Equipment
+20K,20K Dozer With Cab,01-DAY,,,D,5.00,6.00,30.00,,,,0.00,No,CAT,Cat Rental Equipment
+20K,20K Dozer With Cab,03-MONTH,27.09,,D,5.00,6.00,30.00,,,,0.00,No,CAT,Cat Rental Equipment
+20K,20K Dozer With Cab,ABR,,,D,5.00,6.00,30.00,,,,0.00,No,CAT,Cat Rental Equipment
+20K,20K Dozer With Cab,CA,58.59,,D,5.00,6.00,30.00,,,,0.00,No,CAT,Cat Rental Equipment
+20K,20K Dozer With Cab,CB,47.25,,D,5.00,6.00,30.00,,,,0.00,No,CAT,Cat Rental Equipment
+20KE,20K Excavator (308 Size),02-WEEK,52.00,,D,3.75,6.00,22.50,,,,0.00,No,CAT,Cat Rental Equipment
+20KE,20K Excavator (308 Size),01-DAY,,,D,3.75,6.00,22.50,,,,0.00,No,CAT,Cat Rental Equipment
+20KE,20K Excavator (308 Size),03-MONTH,30.68,,D,3.75,6.00,22.50,,,,0.00,No,CAT,Cat Rental Equipment
+20KE,20K Excavator (308 Size),ABR,,,D,3.75,6.00,22.50,,,,0.00,No,CAT,Cat Rental Equipment
+20KE,20K Excavator (308 Size),CA,48.36,,D,3.75,6.00,22.50,,,,0.00,No,CAT,Cat Rental Equipment
+20KE,20K Excavator (308 Size),CB,39.00,,D,3.75,6.00,22.50,,,,0.00,No,CAT,Cat Rental Equipment
+226SS,Wheel Skid Steer (226 Size),02-WEEK,17.50,,,2.00,6.00,12.00,,1.00,1.00,1.00,No,,
+226SS,Wheel Skid Steer (226 Size),01-DAY,,,,,,0.00,,,,0.00,No,,
+226SS,Wheel Skid Steer (226 Size),03-MONTH,,,,,,0.00,,,,0.00,No,,
+226SS,Wheel Skid Steer (226 Size),ABR,,,,,,0.00,,,,0.00,No,,
+226SS,Wheel Skid Steer (226 Size),CA,,,,,,0.00,,,,0.00,No,,
+226SS,Wheel Skid Steer (226 Size),CB,,,,,,0.00,,,,0.00,No,,
+24P,"24"" Planer Attachment",02-WEEK,70.00,,,,,0.00,,,,0.00,No,,
+24P,"24"" Planer Attachment",01-DAY,,,,,,0.00,,,,0.00,No,,
+24P,"24"" Planer Attachment",03-MONTH,,,,,,0.00,,,,0.00,No,,
+24P,"24"" Planer Attachment",ABR,,,,,,0.00,,,,0.00,No,,
+24P,"24"" Planer Attachment",CA,,,,,,0.00,,,,0.00,No,,
+24P,"24"" Planer Attachment",CB,,,,,,0.00,,,,0.00,No,,
+250CFM,250 CFM Air Compressor,02-WEEK,25.00,,,,,0.00,,,,0.00,No,,
+250CFM,250 CFM Air Compressor,01-DAY,,,,,,0.00,,,,0.00,No,,
+250CFM,250 CFM Air Compressor,03-MONTH,,,,,,0.00,,,,0.00,No,,
+250CFM,250 CFM Air Compressor,ABR,,,,,,0.00,,,,0.00,No,,
+250CFM,250 CFM Air Compressor,CA,,,,,,0.00,,,,0.00,No,,
+250CFM,250 CFM Air Compressor,CB,,,,,,0.00,,,,0.00,No,,
+259SS,Track Skid Steer (259 Size),02-WEEK,33.00,,D,3.13,6.00,18.78,,,,0.00,No,CAT,Cat Rental Equipment
+259SS,Track Skid Steer (259 Size),01-DAY,,,D,3.13,6.00,18.78,,,,0.00,No,CAT,Cat Rental Equipment
+259SS,Track Skid Steer (259 Size),03-MONTH,23.30,,D,3.13,6.00,18.78,,,,0.00,No,CAT,Cat Rental Equipment
+259SS,Track Skid Steer (259 Size),ABR,,,D,3.13,6.00,18.78,,,,0.00,No,CAT,Cat Rental Equipment
+259SS,Track Skid Steer (259 Size),CA,30.69,,D,3.13,6.00,18.78,,,,0.00,No,CAT,Cat Rental Equipment
+259SS,Track Skid Steer (259 Size),CB,24.75,,D,3.13,6.00,18.78,,,,0.00,No,CAT,Cat Rental Equipment
+279SS,Track Skid Steer (279 Size),02-WEEK,45.00,,D,4.00,6.00,24.00,,,,0.00,No,CAT,Cat Rental Equipment
+279SS,Track Skid Steer (279 Size),01-DAY,,,D,4.00,6.00,24.00,,,,0.00,No,CAT,Cat Rental Equipment
+279SS,Track Skid Steer (279 Size),03-MONTH,28.74,,D,4.00,6.00,24.00,,,,0.00,No,CAT,Cat Rental Equipment
+279SS,Track Skid Steer (279 Size),ABR,,,D,4.00,6.00,24.00,,,,0.00,No,CAT,Cat Rental Equipment
+279SS,Track Skid Steer (279 Size),CA,41.85,,D,4.00,6.00,24.00,,,,0.00,No,CAT,Cat Rental Equipment
+279SS,Track Skid Steer (279 Size),CB,33.75,,D,4.00,6.00,24.00,,,,0.00,No,CAT,Cat Rental Equipment
+34KE,34K Excavator (315 Size),02-WEEK,58.16,,D,12.50,6.00,75.00,,,,0.00,No,CAT,Cat Rental Equipment
+34KE,34K Excavator (315 Size),01-DAY,,,D,12.50,6.00,75.00,,,,0.00,No,CAT,Cat Rental Equipment
+34KE,34K Excavator (315 Size),03-MONTH,35.57,,D,12.50,6.00,75.00,,,,0.00,No,CAT,Cat Rental Equipment
+34KE,34K Excavator (315 Size),ABR,,,D,12.50,6.00,75.00,,,,0.00,No,CAT,Cat Rental Equipment
+34KE,34K Excavator (315 Size),CA,54.09,,D,12.50,6.00,75.00,,,,0.00,No,CAT,Cat Rental Equipment
+34KE,34K Excavator (315 Size),CB,43.62,,D,12.50,6.00,75.00,,,,0.00,No,CAT,Cat Rental Equipment
+35K,35K Dozer With Cab,02-WEEK,99.00,,D,6.25,6.00,37.50,,,,0.00,No,CAT,Cat Rental Equipment
+35K,35K Dozer With Cab,01-DAY,,,D,6.25,6.00,37.50,,,,0.00,No,CAT,Cat Rental Equipment
+35K,35K Dozer With Cab,03-MONTH,33.47,,D,6.25,6.00,37.50,,,,0.00,No,CAT,Cat Rental Equipment
+35K,35K Dozer With Cab,ABR,,,D,6.25,6.00,37.50,,,,0.00,No,CAT,Cat Rental Equipment
+35K,35K Dozer With Cab,CA,92.07,,D,6.25,6.00,37.50,,,,0.00,No,CAT,Cat Rental Equipment
+35K,35K Dozer With Cab,CB,74.25,,D,6.25,6.00,37.50,,,,0.00,No,CAT,Cat Rental Equipment
+3CY,"3 Cy - 30,000 LB Loader (938 Size)",02-WEEK,85.00,,D,3.75,6.00,22.50,,,,0.00,No,CAT,Cat Rental Equipment
+3CY,"3 Cy - 30,000 LB Loader (938 Size)",01-DAY,,,D,3.75,6.00,22.50,,,,0.00,No,CAT,Cat Rental Equipment
+3CY,"3 Cy - 30,000 LB Loader (938 Size)",03-MONTH,36.92,,D,3.75,6.00,22.50,,,,0.00,No,CAT,Cat Rental Equipment
+3CY,"3 Cy - 30,000 LB Loader (938 Size)",ABR,,,D,3.75,6.00,22.50,,,,0.00,No,CAT,Cat Rental Equipment
+3CY,"3 Cy - 30,000 LB Loader (938 Size)",CA,79.05,,D,3.75,6.00,22.50,,,,0.00,No,CAT,Cat Rental Equipment
+3CY,"3 Cy - 30,000 LB Loader (938 Size)",CB,63.75,,D,3.75,6.00,22.50,,,,0.00,No,CAT,Cat Rental Equipment
+40FTFB,40 Ft Flatbed,02-WEEK,150.00,,,,,0.00,,,,0.00,No,,
+40FTFB,40 Ft Flatbed,01-DAY,,,,,,0.00,,,,0.00,No,,
+40FTFB,40 Ft Flatbed,03-MONTH,,,,,,0.00,,,,0.00,No,,
+40FTFB,40 Ft Flatbed,ABR,,,,,,0.00,,,,0.00,No,,
+40FTFB,40 Ft Flatbed,CA,,,,,,0.00,,,,0.00,No,,
+40FTFB,40 Ft Flatbed,CB,,,,,,0.00,,,,0.00,No,,
+420,420 Size Backhoe,02-WEEK,32.40,,D,1.45,6.00,8.70,,,,0.00,No,CAT,Cat Rental Equipment
+420,420 Size Backhoe,01-DAY,,,D,1.45,6.00,8.70,,,,0.00,No,CAT,Cat Rental Equipment
+420,420 Size Backhoe,03-MONTH,18.78,,D,1.45,6.00,8.70,,,,0.00,No,CAT,Cat Rental Equipment
+420,420 Size Backhoe,ABR,,,D,1.45,6.00,8.70,,,,0.00,No,CAT,Cat Rental Equipment
+420,420 Size Backhoe,CA,30.13,,D,1.45,6.00,8.70,,,,0.00,No,CAT,Cat Rental Equipment
+420,420 Size Backhoe,CB,24.30,,D,1.45,6.00,8.70,,,,0.00,No,CAT,Cat Rental Equipment
+45KE,45K Excavator (320 Size),02-WEEK,88.00,,D,12.50,6.00,75.00,,,,0.00,No,CAT,Cat Rental Equipment
+45KE,45K Excavator (320 Size),01-DAY,,,D,12.50,6.00,75.00,,,,0.00,No,CAT,Cat Rental Equipment
+45KE,45K Excavator (320 Size),03-MONTH,46.86,,D,12.50,6.00,75.00,,,,0.00,No,CAT,Cat Rental Equipment
+45KE,45K Excavator (320 Size),ABR,,,D,12.50,6.00,75.00,,,,0.00,No,CAT,Cat Rental Equipment
+45KE,45K Excavator (320 Size),CA,81.84,,D,12.50,6.00,75.00,,,,0.00,No,CAT,Cat Rental Equipment
+45KE,45K Excavator (320 Size),CB,66.00,,D,12.50,6.00,75.00,,,,0.00,No,CAT,Cat Rental Equipment
+48C,"48"" COMPACTOR",02-WEEK,39.00,,RD,1.87,6.00,11.22,,,,0.00,No,,
+48C,"48"" COMPACTOR",01-DAY,,,RD,,6.00,0.00,,,,0.00,No,,
+48C,"48"" COMPACTOR",03-MONTH,,,RD,,6.00,0.00,,,,0.00,No,,
+48C,"48"" COMPACTOR",ABR,,,RD,,6.00,0.00,,,,0.00,No,,
+48C,"48"" COMPACTOR",CA,36.27,,RD,1.87,6.00,11.22,,,,0.00,No,,
+48C,"48"" COMPACTOR",CB,29.25,,RD,,6.00,0.00,,,,0.00,No,,
+48DDR,"48"" Double Drum Roller (5-6K)",02-WEEK,30.00,,D,2.00,6.00,12.00,,,,0.00,No,CAT,Cat Rental Equipment
+48DDR,"48"" Double Drum Roller (5-6K)",01-DAY,,,D,2.00,6.00,12.00,,,,0.00,No,CAT,Cat Rental Equipment
+48DDR,"48"" Double Drum Roller (5-6K)",03-MONTH,14.50,,D,2.00,6.00,12.00,,,,0.00,No,CAT,Cat Rental Equipment
+48DDR,"48"" Double Drum Roller (5-6K)",ABR,,,D,2.00,6.00,12.00,,,,0.00,No,CAT,Cat Rental Equipment
+48DDR,"48"" Double Drum Roller (5-6K)",CA,27.90,,D,2.00,6.00,12.00,,,,0.00,No,CAT,Cat Rental Equipment
+48DDR,"48"" Double Drum Roller (5-6K)",CB,22.50,,D,2.00,6.00,12.00,,,,0.00,No,CAT,Cat Rental Equipment
+48R,"48"" Smooth Roller",02-WEEK,51.00,,,,,0.00,,,,0.00,No,,
+48R,"48"" Smooth Roller",01-DAY,,,,,,0.00,,,,0.00,No,,
+48R,"48"" Smooth Roller",03-MONTH,,,,,,0.00,,,,0.00,No,,
+48R,"48"" Smooth Roller",ABR,,,,,,0.00,,,,0.00,No,,
+48R,"48"" Smooth Roller",CA,,,,,,0.00,,,,0.00,No,,
+48R,"48"" Smooth Roller",CB,,,,,,0.00,,,,0.00,No,,
+4CY,"4 Cy - 40,000 LB Loader (950 Size)",02-WEEK,95.00,,D,4.50,6.00,27.00,,,,0.00,No,CAT,Cat Rental Equipment
+4CY,"4 Cy - 40,000 LB Loader (950 Size)",01-DAY,,,D,4.50,6.00,27.00,,,,0.00,No,CAT,Cat Rental Equipment
+4CY,"4 Cy - 40,000 LB Loader (950 Size)",03-MONTH,42.23,,D,4.50,6.00,27.00,,,,0.00,No,CAT,Cat Rental Equipment
+4CY,"4 Cy - 40,000 LB Loader (950 Size)",ABR,,,D,4.50,6.00,27.00,,,,0.00,No,CAT,Cat Rental Equipment
+4CY,"4 Cy - 40,000 LB Loader (950 Size)",CA,88.35,,D,4.50,6.00,27.00,,,,0.00,No,CAT,Cat Rental Equipment
+4CY,"4 Cy - 40,000 LB Loader (950 Size)",CB,71.25,,D,4.50,6.00,27.00,,,,0.00,No,CAT,Cat Rental Equipment
+4KPWT,"Hot Pressure Washer 4,000 PSI",02-WEEK,25.00,,,,,0.00,,,,0.00,No,,
+4KPWT,"Hot Pressure Washer 4,000 PSI",01-DAY,37.50,,,,,0.00,,,,0.00,No,,
+4KPWT,"Hot Pressure Washer 4,000 PSI",03-MONTH,,,,,,0.00,,,,0.00,No,,
+4KPWT,"Hot Pressure Washer 4,000 PSI",ABR,,,,,,0.00,,,,0.00,No,,
+4KPWT,"Hot Pressure Washer 4,000 PSI",CA,,,,,,0.00,,,,0.00,No,,
+4KPWT,"Hot Pressure Washer 4,000 PSI",CB,,,,,,0.00,,,,0.00,No,,
+50K,50K Dozer With Cab,02-WEEK,102.38,,D,8.00,6.00,48.00,,,,0.00,No,CAT,Cat Rental Equipment
+50K,50K Dozer With Cab,01-DAY,,,D,8.00,6.00,48.00,,,,0.00,No,CAT,Cat Rental Equipment
+50K,50K Dozer With Cab,03-MONTH,58.41,,D,8.00,6.00,48.00,,,,0.00,No,CAT,Cat Rental Equipment
+50K,50K Dozer With Cab,ABR,,,D,8.00,6.00,48.00,,,,0.00,No,CAT,Cat Rental Equipment
+50K,50K Dozer With Cab,CA,95.21,,D,8.00,6.00,48.00,,,,0.00,No,CAT,Cat Rental Equipment
+50K,50K Dozer With Cab,CB,76.79,,D,8.00,6.00,48.00,,,,0.00,No,CAT,Cat Rental Equipment
+54DDR,"54"" Double Drum Roller (8-9K)",02-WEEK,50.00,,D,3.75,6.00,22.50,,,,0.00,No,CAT,Cat Rental Equipment
+54DDR,"54"" Double Drum Roller (8-9K)",01-DAY,,,D,3.75,6.00,22.50,,,,0.00,No,CAT,Cat Rental Equipment
+54DDR,"54"" Double Drum Roller (8-9K)",03-MONTH,22.07,,D,3.75,6.00,22.50,,,,0.00,No,CAT,Cat Rental Equipment
+54DDR,"54"" Double Drum Roller (8-9K)",ABR,,,D,3.75,6.00,22.50,,,,0.00,No,CAT,Cat Rental Equipment
+54DDR,"54"" Double Drum Roller (8-9K)",CA,46.50,,D,3.75,6.00,22.50,,,,0.00,No,CAT,Cat Rental Equipment
+54DDR,"54"" Double Drum Roller (8-9K)",CB,37.50,,D,3.75,6.00,22.50,,,,0.00,No,CAT,Cat Rental Equipment
+55KE,55 K Excavator (320 Size),02-WEEK,96.00,,D,12.50,6.00,75.00,,,,0.00,No,CAT,Cat Rental Equipment
+55KE,55 K Excavator (320 Size),01-DAY,,,D,12.50,6.00,75.00,,,,0.00,No,CAT,Cat Rental Equipment
+55KE,55 K Excavator (320 Size),03-MONTH,48.40,,D,12.50,6.00,75.00,,,,0.00,No,CAT,Cat Rental Equipment
+55KE,55 K Excavator (320 Size),ABR,,,D,12.50,6.00,75.00,,,,0.00,No,CAT,Cat Rental Equipment
+55KE,55 K Excavator (320 Size),CA,89.28,,D,12.50,6.00,75.00,,,,0.00,No,CAT,Cat Rental Equipment
+55KE,55 K Excavator (320 Size),CB,72.00,,D,12.50,6.00,75.00,,,,0.00,No,CAT,Cat Rental Equipment
+5CY,"5 Cy - 50,000 LB Loader (966 Size)",02-WEEK,105.00,,D,6.00,6.00,36.00,,,,0.00,No,CAT,Cat Rental Equipment
+5CY,"5 Cy - 50,000 LB Loader (966 Size)",01-DAY,,,D,6.00,6.00,36.00,,,,0.00,No,CAT,Cat Rental Equipment
+5CY,"5 Cy - 50,000 LB Loader (966 Size)",03-MONTH,79.69,,D,6.00,6.00,36.00,,,,0.00,No,CAT,Cat Rental Equipment
+5CY,"5 Cy - 50,000 LB Loader (966 Size)",ABR,,,D,6.00,6.00,36.00,,,,0.00,No,CAT,Cat Rental Equipment
+5CY,"5 Cy - 50,000 LB Loader (966 Size)",CA,97.65,,D,6.00,6.00,36.00,,,,0.00,No,CAT,Cat Rental Equipment
+5CY,"5 Cy - 50,000 LB Loader (966 Size)",CB,78.75,,D,6.00,6.00,36.00,,,,0.00,No,CAT,Cat Rental Equipment
+60M,"60"" Mower Attachment",02-WEEK,45.00,,,,,0.00,,,,0.00,No,,
+60M,"60"" Mower Attachment",01-DAY,,,,,,0.00,,,,0.00,No,,
+60M,"60"" Mower Attachment",03-MONTH,,,,,,0.00,,,,0.00,No,,
+60M,"60"" Mower Attachment",ABR,,,,,,0.00,,,,0.00,No,,
+60M,"60"" Mower Attachment",CA,,,,,,0.00,,,,0.00,No,,
+60M,"60"" Mower Attachment",CB,,,,,,0.00,,,,0.00,No,,
+615,WTS 615 CAB/AIR SCRAPER,02-WEEK,147.00,,D,4.37,6.00,26.22,,,,0.00,No,CAT,Cat Rental Equipment
+615,WTS 615 CAB/AIR SCRAPER,01-DAY,,,D,4.37,6.00,26.22,,,,0.00,No,CAT,Cat Rental Equipment
+615,WTS 615 CAB/AIR SCRAPER,03-MONTH,94.83,,D,4.37,6.00,26.22,,,,0.00,No,CAT,Cat Rental Equipment
+615,WTS 615 CAB/AIR SCRAPER,ABR,,,D,4.37,6.00,26.22,,,,0.00,No,CAT,Cat Rental Equipment
+615,WTS 615 CAB/AIR SCRAPER,CA,136.71,,D,4.37,6.00,26.22,,,,0.00,No,CAT,Cat Rental Equipment
+615,WTS 615 CAB/AIR SCRAPER,CB,110.25,,D,4.37,6.00,26.22,,,,0.00,No,CAT,Cat Rental Equipment
+623,WTS 623 CAB/AIR SCRAPER,02-WEEK,243.00,,D,18.75,6.00,112.50,,,,0.00,No,CAT,Cat Rental Equipment
+623,WTS 623 CAB/AIR SCRAPER,01-DAY,,,D,18.75,6.00,112.50,,,,0.00,No,CAT,Cat Rental Equipment
+623,WTS 623 CAB/AIR SCRAPER,03-MONTH,175.31,,D,18.75,6.00,112.50,,,,0.00,No,CAT,Cat Rental Equipment
+623,WTS 623 CAB/AIR SCRAPER,ABR,,,D,18.75,6.00,112.50,,,,0.00,No,CAT,Cat Rental Equipment
+623,WTS 623 CAB/AIR SCRAPER,CA,225.99,,D,18.75,6.00,112.50,,,,0.00,No,CAT,Cat Rental Equipment
+623,WTS 623 CAB/AIR SCRAPER,CB,182.25,,D,18.75,6.00,112.50,,,,0.00,No,CAT,Cat Rental Equipment
+627,WTS 627 CAB/AIR SCRAPER,02-WEEK,270.00,,D,,6.00,0.00,,,,0.00,No,CAT,Cat Rental Equipment
+627,WTS 627 CAB/AIR SCRAPER,01-DAY,,,D,,6.00,0.00,,,,0.00,No,CAT,Cat Rental Equipment
+627,WTS 627 CAB/AIR SCRAPER,03-MONTH,,,D,,6.00,0.00,,,,0.00,No,CAT,Cat Rental Equipment
+627,WTS 627 CAB/AIR SCRAPER,ABR,,,D,,6.00,0.00,,,,0.00,No,CAT,Cat Rental Equipment
+627,WTS 627 CAB/AIR SCRAPER,CA,,,D,,6.00,0.00,,,,0.00,No,CAT,Cat Rental Equipment
+627,WTS 627 CAB/AIR SCRAPER,CB,,,D,,6.00,0.00,,,,0.00,No,CAT,Cat Rental Equipment
+66C,"66"" COMPACTOR",02-WEEK,55.00,,D,2.50,6.00,15.00,,,,0.00,No,,
+66C,"66"" COMPACTOR",01-DAY,,,D,,6.00,0.00,,,,0.00,No,,
+66C,"66"" COMPACTOR",03-MONTH,,,D,,6.00,0.00,,,,0.00,No,,
+66C,"66"" COMPACTOR",ABR,,,D,,6.00,0.00,,,,0.00,No,,
+66C,"66"" COMPACTOR",CA,51.15,,D,2.50,6.00,15.00,,,,0.00,No,,
+66C,"66"" COMPACTOR",CB,41.25,,D,,6.00,0.00,,,,0.00,No,,
+66R,"66"" Smooth Roller",02-WEEK,70.00,,,,,0.00,,,,0.00,No,,
+66R,"66"" Smooth Roller",01-DAY,,,,,,0.00,,,,0.00,No,,
+66R,"66"" Smooth Roller",03-MONTH,,,,,,0.00,,,,0.00,No,,
+66R,"66"" Smooth Roller",ABR,,,,,,0.00,,,,0.00,No,,
+66R,"66"" Smooth Roller",CA,,,,,,0.00,,,,0.00,No,,
+66R,"66"" Smooth Roller",CB,,,,,,0.00,,,,0.00,No,,
+70KE,70K Excavator (330 Size),02-WEEK,130.50,,D,14.00,6.00,84.00,,,,0.00,No,CAT,Cat Rental Equipment
+70KE,70K Excavator (330 Size),01-DAY,,,D,14.00,6.00,84.00,,,,0.00,No,CAT,Cat Rental Equipment
+70KE,70K Excavator (330 Size),03-MONTH,79.69,,D,14.00,6.00,84.00,,,,0.00,No,CAT,Cat Rental Equipment
+70KE,70K Excavator (330 Size),ABR,,,D,14.00,6.00,84.00,,,,0.00,No,CAT,Cat Rental Equipment
+70KE,70K Excavator (330 Size),CA,121.37,,D,14.00,6.00,84.00,,,,0.00,No,CAT,Cat Rental Equipment
+70KE,70K Excavator (330 Size),CB,97.88,,D,14.00,6.00,84.00,,,,0.00,No,CAT,Cat Rental Equipment
+84C,"84"" COMPACTOR",02-WEEK,80.00,,D,6.25,6.00,37.50,,,,0.00,No,,
+84C,"84"" COMPACTOR",01-DAY,,,D,,6.00,0.00,,,,0.00,No,,
+84C,"84"" COMPACTOR",03-MONTH,,,D,,6.00,0.00,,,,0.00,No,,
+84C,"84"" COMPACTOR",ABR,,,D,,6.00,0.00,,,,0.00,No,,
+84C,"84"" COMPACTOR",CA,74.40,,D,6.25,6.00,37.50,,,,0.00,No,,
+84C,"84"" COMPACTOR",CB,60.00,,D,,6.00,0.00,,,,0.00,No,,
+84DDR,"84"" Double Drum Roller (23-25K)",02-WEEK,91.00,,D,3.75,6.00,22.50,,,,0.00,No,CAT,Cat Rental Equipment
+84DDR,"84"" Double Drum Roller (23-25K)",01-DAY,,,D,3.75,6.00,22.50,,,,0.00,No,CAT,Cat Rental Equipment
+84DDR,"84"" Double Drum Roller (23-25K)",03-MONTH,30.39,,D,3.75,6.00,22.50,,,,0.00,No,CAT,Cat Rental Equipment
+84DDR,"84"" Double Drum Roller (23-25K)",ABR,,,D,3.75,6.00,22.50,,,,0.00,No,CAT,Cat Rental Equipment
+84DDR,"84"" Double Drum Roller (23-25K)",CA,84.63,,D,3.75,6.00,22.50,,,,0.00,No,CAT,Cat Rental Equipment
+84DDR,"84"" Double Drum Roller (23-25K)",CB,68.25,,D,3.75,6.00,22.50,,,,0.00,No,CAT,Cat Rental Equipment
+84R,"84"" Smooth Roller",02-WEEK,118.00,,,,,0.00,,,,0.00,No,,
+84R,"84"" Smooth Roller",01-DAY,,,,,,0.00,,,,0.00,No,,
+84R,"84"" Smooth Roller",03-MONTH,,,,,,0.00,,,,0.00,No,,
+84R,"84"" Smooth Roller",ABR,,,,,,0.00,,,,0.00,No,,
+84R,"84"" Smooth Roller",CA,,,,,,0.00,,,,0.00,No,,
+84R,"84"" Smooth Roller",CB,,,,,,0.00,,,,0.00,No,,
+8B,8' Broom,02-WEEK,170.00,,D,2.50,6.00,15.00,,,,0.00,No,,
+8B,8' Broom,01-DAY,,,D,2.50,6.00,15.00,,,,0.00,No,,
+8B,8' Broom,03-MONTH,,,D,2.50,6.00,15.00,,,,0.00,No,,
+8B,8' Broom,ABR,,,D,2.50,6.00,15.00,,,,0.00,No,,
+8B,8' Broom,CA,56.73,,D,2.50,6.00,15.00,,,,0.00,No,,
+8B,8' Broom,CB,45.75,,D,,6.00,0.00,,,,0.00,No,,
+95K,95K Dozer With Cab,02-WEEK,209.00,,D,12.50,6.00,75.00,,,,0.00,No,CAT,Cat Rental Equipment
+95K,95K Dozer With Cab,01-DAY,,,D,12.50,6.00,75.00,,,,0.00,No,CAT,Cat Rental Equipment
+95K,95K Dozer With Cab,03-MONTH,126.97,,D,12.50,6.00,75.00,,,,0.00,No,CAT,Cat Rental Equipment
+95K,95K Dozer With Cab,ABR,,,D,12.50,6.00,75.00,,,,0.00,No,CAT,Cat Rental Equipment
+95K,95K Dozer With Cab,CA,194.37,,D,12.50,6.00,75.00,,,,0.00,No,CAT,Cat Rental Equipment
+95K,95K Dozer With Cab,CB,156.75,,D,12.50,6.00,75.00,,,,0.00,No,CAT,Cat Rental Equipment
+ACDIKE,Dike Machine,02-WEEK,65.00,,,,,0.00,,,,0.00,No,,
+ACDIKE,Dike Machine,01-DAY,,,,,,0.00,,,,0.00,No,,
+ACDIKE,Dike Machine,03-MONTH,,,,,,0.00,,,,0.00,No,,
+ACDIKE,Dike Machine,ABR,,,,,,0.00,,,,0.00,No,,
+ACDIKE,Dike Machine,CA,,,,,,0.00,,,,0.00,No,,
+ACDIKE,Dike Machine,CB,,,,,,0.00,,,,0.00,No,,
+AGR,Auger,02-WEEK,40.00,,,,,0.00,,,,0.00,No,,
+AGR,Auger,01-DAY,,,,,,0.00,,,,0.00,No,,
+AGR,Auger,03-MONTH,,,,,,0.00,,,,0.00,No,,
+AGR,Auger,ABR,,,,,,0.00,,,,0.00,No,,
+AGR,Auger,CA,,,,,,0.00,,,,0.00,No,,
+AGR,Auger,CB,,,,,,0.00,,,,0.00,No,,
+BA,Breaker Attachment,02-WEEK,75.00,,,,,0.00,,,,0.00,No,,
+BA,Breaker Attachment,01-DAY,,,,,,0.00,,,,0.00,No,,
+BA,Breaker Attachment,03-MONTH,,,,,,0.00,,,,0.00,No,,
+BA,Breaker Attachment,ABR,,,,,,0.00,,,,0.00,No,,
+BA,Breaker Attachment,CA,33.48,,,,,0.00,,,,0.00,No,,
+BA,Breaker Attachment,CB,27.00,,,,,0.00,,,,0.00,No,,
+BH410,410 Size Backhoe,02-WEEK,78.00,,,,,0.00,,,,0.00,No,,
+BH410,410 Size Backhoe,01-DAY,,,,,,0.00,,,,0.00,No,,
+BH410,410 Size Backhoe,03-MONTH,,,,,,0.00,,,,0.00,No,,
+BH410,410 Size Backhoe,ABR,,,,,,0.00,,,,0.00,No,,
+BH410,410 Size Backhoe,CA,,,,,,0.00,,,,0.00,No,,
+BH410,410 Size Backhoe,CB,,,,,,0.00,,,,0.00,No,,
+BK-18K,"18,000 Gal Baker Tank",02-WEEK,12.50,,,,,0.00,,,,0.00,No,,
+BK-18K,"18,000 Gal Baker Tank",01-DAY,,,,,,0.00,,,,0.00,No,,
+BK-18K,"18,000 Gal Baker Tank",03-MONTH,7.50,,,,,0.00,,,,0.00,No,,
+BK-18K,"18,000 Gal Baker Tank",ABR,,,,,,0.00,,,,0.00,No,,
+BK-18K,"18,000 Gal Baker Tank",CA,,,,,,0.00,,,,0.00,No,,
+BK-18K,"18,000 Gal Baker Tank",CB,,,,,,0.00,,,,0.00,No,,
+BOBT,Bobtail,02-WEEK,65.00,,,,,0.00,,,,0.00,No,,
+BOBT,Bobtail,01-DAY,,,,,,0.00,,,,0.00,No,,
+BOBT,Bobtail,03-MONTH,,,,,,0.00,,,,0.00,No,,
+BOBT,Bobtail,ABR,,,,,,0.00,,,,0.00,No,,
+BOBT,Bobtail,CA,,,,,,0.00,,,,0.00,No,,
+BOBT,Bobtail,CB,,,,,,0.00,,,,0.00,No,,
+BOOM,56' Boom Lift,02-WEEK,30.00,,,,,0.00,,,,0.00,No,,
+BOOM,56' Boom Lift,01-DAY,,,,,,0.00,,,,0.00,No,,
+BOOM,56' Boom Lift,03-MONTH,,,,,,0.00,,,,0.00,No,,
+BOOM,56' Boom Lift,ABR,,,,,,0.00,,,,0.00,No,,
+BOOM,56' Boom Lift,CA,,,,,,0.00,,,,0.00,No,,
+BOOM,56' Boom Lift,CB,,,,,,0.00,,,,0.00,No,,
+BPU,Concrete Boom Pump,02-WEEK,300.00,,,,,0.00,,,,0.00,No,,
+BPU,Concrete Boom Pump,01-DAY,,,,,,0.00,,,,0.00,No,,
+BPU,Concrete Boom Pump,03-MONTH,,,,,,0.00,,,,0.00,No,,
+BPU,Concrete Boom Pump,ABR,,,,,,0.00,,,,0.00,No,,
+BPU,Concrete Boom Pump,CA,,,,,,0.00,,,,0.00,No,,
+BPU,Concrete Boom Pump,CB,,,,,,0.00,,,,0.00,No,,
+BUG2,Buggy - 2 CY,02-WEEK,45.00,,,,,0.00,,,,0.00,No,,
+BUG2,Buggy - 2 CY,01-DAY,,,,,,0.00,,,,0.00,No,,
+BUG2,Buggy - 2 CY,03-MONTH,,,,,,0.00,,,,0.00,No,,
+BUG2,Buggy - 2 CY,ABR,,,,,,0.00,,,,0.00,No,,
+BUG2,Buggy - 2 CY,CA,,,,,,0.00,,,,0.00,No,,
+BUG2,Buggy - 2 CY,CB,,,,,,0.00,,,,0.00,No,,
+C-PUM-SQ,Sequoia Conc Pump,02-WEEK,275.00,,,,,0.00,,,,0.00,No,,
+C-PUM-SQ,Sequoia Conc Pump,01-DAY,,,,,,0.00,,,,0.00,No,,
+C-PUM-SQ,Sequoia Conc Pump,03-MONTH,,,,,,0.00,,,,0.00,No,,
+C-PUM-SQ,Sequoia Conc Pump,ABR,,,,,,0.00,,,,0.00,No,,
+C-PUM-SQ,Sequoia Conc Pump,CA,,,,,,0.00,,,,0.00,No,,
+C-PUM-SQ,Sequoia Conc Pump,CB,,,,,,0.00,,,,0.00,No,,
+CD8,"8"" Core Drill",02-WEEK,37.50,,,,,0.00,,,,0.00,No,,
+CD8,"8"" Core Drill",01-DAY,,,,,,0.00,,,,0.00,No,,
+CD8,"8"" Core Drill",03-MONTH,,,,,,0.00,,,,0.00,No,,
+CD8,"8"" Core Drill",ABR,,,,,,0.00,,,,0.00,No,,
+CD8,"8"" Core Drill",CA,,,,,,0.00,,,,0.00,No,,
+CD8,"8"" Core Drill",CB,,,,,,0.00,,,,0.00,No,,
+CRNDY,Daily Crane,02-WEEK,500.00,,,,,0.00,,,,0.00,No,,
+CRNDY,Daily Crane,01-DAY,,,,,,0.00,,,,0.00,No,,
+CRNDY,Daily Crane,03-MONTH,,,,,,0.00,,,,0.00,No,,
+CRNDY,Daily Crane,ABR,,,,,,0.00,,,,0.00,No,,
+CRNDY,Daily Crane,CA,,,,,,0.00,,,,0.00,No,,
+CRNDY,Daily Crane,CB,,,,,,0.00,,,,0.00,No,,
+CRWLRCRN,Crawler Crane,02-WEEK,860.00,,,,,0.00,,,,0.00,No,,
+CRWLRCRN,Crawler Crane,01-DAY,,,,,,0.00,,,,0.00,No,,
+CRWLRCRN,Crawler Crane,03-MONTH,,,,,,0.00,,,,0.00,No,,
+CRWLRCRN,Crawler Crane,ABR,,,,,,0.00,,,,0.00,No,,
+CRWLRCRN,Crawler Crane,CA,,,,,,0.00,,,,0.00,No,,
+CRWLRCRN,Crawler Crane,CB,,,,,,0.00,,,,0.00,No,,
+CT,Crew Truck,02-WEEK,,,D,4.00,6.00,24.00,,,,0.00,No,,
+CT,Crew Truck,01-DAY,,,D,4.00,6.00,24.00,,,,0.00,No,,
+CT,Crew Truck,03-MONTH,,,D,4.00,6.00,24.00,,,,0.00,No,,
+CT,Crew Truck,ABR,,,D,4.00,6.00,24.00,,,,0.00,No,,
+CT,Crew Truck,CA,,,D,2.00,6.00,12.00,,,,0.00,No,,
+CT,Crew Truck,CB,,,D,2.00,6.00,12.00,,,,0.00,No,,
+CW,Compaction Wheel,02-WEEK,17.00,,,,,0.00,,,,0.00,No,,
+CW,Compaction Wheel,01-DAY,,,,,,0.00,,,,0.00,No,,
+CW,Compaction Wheel,03-MONTH,,,,,,0.00,,,,0.00,No,,
+CW,Compaction Wheel,ABR,,,,,,0.00,,,,0.00,No,,
+CW,Compaction Wheel,CA,15.81,,,,,0.00,,,,0.00,No,,
+CW,Compaction Wheel,CB,12.75,,,,,0.00,,,,0.00,No,,
+D6-LGP,CAT D6 LGP,02-WEEK,141.75,9.75,,5.90,8.00,47.20,,0.08,30.00,2.40,No,CRESCO,Cresco Equipment Rentals & Affiliates
+D6-LGP,CAT D6 LGP,01-DAY,236.25,9.75,,5.90,8.00,47.20,,0.08,30.00,2.40,No,CRESCO,Cresco Equipment Rentals & Affiliates
+D6-LGP,CAT D6 LGP,03-MONTH,,,,,,0.00,,,,0.00,No,,Cresco Equipment Rentals & Affiliates
+D6-LGP,CAT D6 LGP,ABR,,,,,,0.00,,,,0.00,No,,Cresco Equipment Rentals & Affiliates
+D6-LGP,CAT D6 LGP,CA,,,,,,0.00,,,,0.00,No,,Cresco Equipment Rentals & Affiliates
+D6-LGP,CAT D6 LGP,CB,,,,,,0.00,,,,0.00,No,,Cresco Equipment Rentals & Affiliates
+DR,Drill Rig,02-WEEK,400.00,,,,,0.00,,,,0.00,No,,
+DR,Drill Rig,01-DAY,,,,,,0.00,,,,0.00,No,,
+DR,Drill Rig,03-MONTH,,,,,,0.00,,,,0.00,No,,
+DR,Drill Rig,ABR,,,,,,0.00,,,,0.00,No,,
+DR,Drill Rig,CA,,,,,,0.00,,,,0.00,No,,
+DR,Drill Rig,CB,,,,,,0.00,,,,0.00,No,,
+DRPTNK,Drop Tank - Overkote,02-WEEK,225.00,,,,,0.00,,,,0.00,No,,
+DRPTNK,Drop Tank - Overkote,01-DAY,,,,,,0.00,,,,0.00,No,,
+DRPTNK,Drop Tank - Overkote,03-MONTH,,,,,,0.00,,,,0.00,No,,
+DRPTNK,Drop Tank - Overkote,ABR,,,,,,0.00,,,,0.00,No,,
+DRPTNK,Drop Tank - Overkote,CA,,,,,,0.00,,,,0.00,No,,
+DRPTNK,Drop Tank - Overkote,CB,,,,,,0.00,,,,0.00,No,,
+DRV2200,Vameer 2200,02-WEEK,750.00,,,,,0.00,,,,0.00,No,,
+DRV2200,Vameer 2200,01-DAY,,,,,,0.00,,,,0.00,No,,
+DRV2200,Vameer 2200,03-MONTH,,,,,,0.00,,,,0.00,No,,
+DRV2200,Vameer 2200,ABR,,,,,,0.00,,,,0.00,No,,
+DRV2200,Vameer 2200,CA,,,,,,0.00,,,,0.00,No,,
+DRV2200,Vameer 2200,CB,,,,,,0.00,,,,0.00,No,,
+F350CT,F350 Crew Truck,02-WEEK,50.00,,,,,0.00,,,,0.00,No,,
+F350CT,F350 Crew Truck,01-DAY,,,,,,0.00,,,,0.00,No,,
+F350CT,F350 Crew Truck,03-MONTH,,,,,,0.00,,,,0.00,No,,
+F350CT,F350 Crew Truck,ABR,,,,,,0.00,,,,0.00,No,,
+F350CT,F350 Crew Truck,CA,,,,,,0.00,,,,0.00,No,,
+F350CT,F350 Crew Truck,CB,,,,,,0.00,,,,0.00,No,,
+FRT,Form Trailer,02-WEEK,45.00,,,,,0.00,,,,0.00,No,,
+FRT,Form Trailer,01-DAY,,,,,,0.00,,,,0.00,No,,
+FRT,Form Trailer,03-MONTH,,,,,,0.00,,,,0.00,No,,
+FRT,Form Trailer,ABR,,,,,,0.00,,,,0.00,No,,
+FRT,Form Trailer,CA,,,,,,0.00,,,,0.00,No,,
+FRT,Form Trailer,CB,,,,,,0.00,,,,0.00,No,,
+FT,Foreman Truck,02-WEEK,,,UG,4.00,6.00,24.00,,,,0.00,No,,
+FT,Foreman Truck,01-DAY,,,UG,4.00,6.00,24.00,,,,0.00,No,,
+FT,Foreman Truck,03-MONTH,,,UG,4.00,6.00,24.00,,,,0.00,No,,
+FT,Foreman Truck,ABR,,,UG,4.00,6.00,24.00,,,,0.00,No,,
+FT,Foreman Truck,CA,,,UG,2.00,6.00,12.00,,,,0.00,No,,
+FT,Foreman Truck,CB,,,UG,2.00,6.00,12.00,,,,0.00,No,,
+FT30,30 HP Farm Tractor,02-WEEK,24.25,,,12.00,6.00,72.00,,0.01,6.00,0.06,No,SUN,Sunbelt Rentals
+FT30,30 HP Farm Tractor,01-DAY,,,,,,0.00,,,,0.00,No,,Sunbelt Rentals
+FT30,30 HP Farm Tractor,03-MONTH,,,,,,0.00,,,,0.00,No,,Sunbelt Rentals
+FT30,30 HP Farm Tractor,ABR,,,,,,0.00,,,,0.00,No,,Sunbelt Rentals
+FT30,30 HP Farm Tractor,CA,,,,,,0.00,,,,0.00,No,,Sunbelt Rentals
+FT30,30 HP Farm Tractor,CB,,,,,,0.00,,,,0.00,No,,Sunbelt Rentals
+GCT,Grade Checker Truck,02-WEEK,24.00,,,,,0.00,,,,0.00,No,,
+GCT,Grade Checker Truck,01-DAY,,,,,,0.00,,,,0.00,No,,
+GCT,Grade Checker Truck,03-MONTH,,,,,,0.00,,,,0.00,No,,
+GCT,Grade Checker Truck,ABR,,,,,,0.00,,,,0.00,No,,
+GCT,Grade Checker Truck,CA,,,,,,0.00,,,,0.00,No,,
+GCT,Grade Checker Truck,CB,,,,,,0.00,,,,0.00,No,,
+GR4,4' Grinder,02-WEEK,565.00,,,,,0.00,,,,0.00,No,,
+GR4,4' Grinder,01-DAY,,,,,,0.00,,,,0.00,No,,
+GR4,4' Grinder,03-MONTH,,,,,,0.00,,,,0.00,No,,
+GR4,4' Grinder,ABR,,,,,,0.00,,,,0.00,No,,
+GR4,4' Grinder,CA,,,,,,0.00,,,,0.00,No,,
+GR4,4' Grinder,CB,,,,,,0.00,,,,0.00,No,,
+GR6,6' Grinder,02-WEEK,688.00,,,,,0.00,,,,0.00,No,,
+GR6,6' Grinder,01-DAY,,,,,,0.00,,,,0.00,No,,
+GR6,6' Grinder,03-MONTH,,,,,,0.00,,,,0.00,No,,
+GR6,6' Grinder,ABR,,,,,,0.00,,,,0.00,No,,
+GR6,6' Grinder,CA,,,,,,0.00,,,,0.00,No,,
+GR6,6' Grinder,CB,,,,,,0.00,,,,0.00,No,,
+GRDLL10,TELEHANDLER 50-55' 10000#,02-WEEK,45.00,,D,1.50,6.00,9.00,,,,0.00,No,CAT,Cat Rental Equipment
+GRDLL10,TELEHANDLER 50-55' 10000#,01-DAY,,,D,1.50,6.00,9.00,,,,0.00,No,CAT,Cat Rental Equipment
+GRDLL10,TELEHANDLER 50-55' 10000#,03-MONTH,23.53,,D,1.50,6.00,9.00,,,,0.00,No,CAT,Cat Rental Equipment
+GRDLL10,TELEHANDLER 50-55' 10000#,ABR,,,D,1.50,6.00,9.00,,,,0.00,No,CAT,Cat Rental Equipment
+GRDLL10,TELEHANDLER 50-55' 10000#,CA,37.56,,D,1.50,6.00,9.00,,,,0.00,No,CAT,Cat Rental Equipment
+GRDLL10,TELEHANDLER 50-55' 10000#,CB,30.29,,D,1.50,6.00,9.00,,,,0.00,No,CAT,Cat Rental Equipment
+GRDLL6,Telehandler 41' 6500#,02-WEEK,25.00,,,,,0.00,,,,0.00,No,,
+GRDLL6,Telehandler 41' 6500#,01-DAY,,,,,,0.00,,,,0.00,No,,
+GRDLL6,Telehandler 41' 6500#,03-MONTH,23.00,,,,,0.00,,,,0.00,No,,
+GRDLL6,Telehandler 41' 6500#,ABR,,,,,,0.00,,,,0.00,No,,
+GRDLL6,Telehandler 41' 6500#,CA,,,,,,0.00,,,,0.00,No,,
+GRDLL6,Telehandler 41' 6500#,CB,,,,,,0.00,,,,0.00,No,,
+H-30LB,Hammer 30 LB,02-WEEK,10.00,,,,,0.00,,,,0.00,No,,
+H-30LB,Hammer 30 LB,01-DAY,,,,,,0.00,,,,0.00,No,,
+H-30LB,Hammer 30 LB,03-MONTH,,,,,,0.00,,,,0.00,No,,
+H-30LB,Hammer 30 LB,ABR,,,,,,0.00,,,,0.00,No,,
+H-30LB,Hammer 30 LB,CA,,,,,,0.00,,,,0.00,No,,
+H-30LB,Hammer 30 LB,CB,,,,,,0.00,,,,0.00,No,,
+HNDTLS,Hand Tools,02-WEEK,5.00,,,,,0.00,,,,0.00,No,,
+HNDTLS,Hand Tools,01-DAY,,,,,,0.00,,,,0.00,No,,
+HNDTLS,Hand Tools,03-MONTH,,,,,,0.00,,,,0.00,No,,
+HNDTLS,Hand Tools,ABR,,,,,,0.00,,,,0.00,No,,
+HNDTLS,Hand Tools,CA,,,,,,0.00,,,,0.00,No,,
+HNDTLS,Hand Tools,CB,,,,,,0.00,,,,0.00,No,,
+K-RAIL,20' K Rail,02-WEEK,2.50,,,,,0.00,,,,0.00,No,,
+K-RAIL,20' K Rail,01-DAY,12.50,,,,,0.00,,,,0.00,No,,
+K-RAIL,20' K Rail,03-MONTH,0.63,,,,,0.00,,,,0.00,No,,
+K-RAIL,20' K Rail,ABR,,,,,,0.00,,,,0.00,No,,
+K-RAIL,20' K Rail,CA,,,,,,0.00,,,,0.00,No,,
+K-RAIL,20' K Rail,CB,,,,,,0.00,,,,0.00,No,,
+L815C,815 CAB/AIR COMPACTOR,02-WEEK,138.00,,D,9.37,6.00,56.22,,,,0.00,No,CAT,Cat Rental Equipment
+L815C,815 CAB/AIR COMPACTOR,01-DAY,,,D,9.37,6.00,56.22,,,,0.00,No,CAT,Cat Rental Equipment
+L815C,815 CAB/AIR COMPACTOR,03-MONTH,94.30,,D,9.37,6.00,56.22,,,,0.00,No,CAT,Cat Rental Equipment
+L815C,815 CAB/AIR COMPACTOR,ABR,,,D,9.37,6.00,56.22,,,,0.00,No,CAT,Cat Rental Equipment
+L815C,815 CAB/AIR COMPACTOR,CA,128.34,,D,9.37,6.00,56.22,,,,0.00,No,CAT,Cat Rental Equipment
+L815C,815 CAB/AIR COMPACTOR,CB,103.50,,D,9.37,6.00,56.22,,,,0.00,No,CAT,Cat Rental Equipment
+L825C,825 Cab/Air Compactor,02-WEEK,260.00,,,,,0.00,,,,0.00,No,,
+L825C,825 Cab/Air Compactor,01-DAY,,,,,,0.00,,,,0.00,No,,
+L825C,825 Cab/Air Compactor,03-MONTH,,,,,,0.00,,,,0.00,No,,
+L825C,825 Cab/Air Compactor,ABR,,,,,,0.00,,,,0.00,No,,
+L825C,825 Cab/Air Compactor,CA,,,,,,0.00,,,,0.00,No,,
+L825C,825 Cab/Air Compactor,CB,,,,,,0.00,,,,0.00,No,,
+LPU,Line Pump,02-WEEK,150.00,,,,,0.00,,,,0.00,No,,
+LPU,Line Pump,01-DAY,,,,,,0.00,,,,0.00,No,,
+LPU,Line Pump,03-MONTH,,,,,,0.00,,,,0.00,No,,
+LPU,Line Pump,ABR,,,,,,0.00,,,,0.00,No,,
+LPU,Line Pump,CA,,,,,,0.00,,,,0.00,No,,
+LPU,Line Pump,CB,,,,,,0.00,,,,0.00,No,,
+MHB-4X10,4' X 10' X 10' Man Hole Box,02-WEEK,7.50,,,,,0.00,,,,0.00,No,,
+MHB-4X10,4' X 10' X 10' Man Hole Box,01-DAY,40.00,,,,,0.00,,,,0.00,No,,
+MHB-4X10,4' X 10' X 10' Man Hole Box,03-MONTH,5.60,,,,,0.00,,,,0.00,No,,
+MHB-4X10,4' X 10' X 10' Man Hole Box,ABR,,,,,,0.00,,,,0.00,No,,
+MHB-4X10,4' X 10' X 10' Man Hole Box,CA,,,,,,0.00,,,,0.00,No,,
+MHB-4X10,4' X 10' X 10' Man Hole Box,CB,,,,,,0.00,,,,0.00,No,,
+MHB-8X10,8' X 10' X 10' Man Hole Box,02-WEEK,14.75,,,,,0.00,,,,0.00,No,NTS,National Trench Saftey
+MHB-8X10,8' X 10' X 10' Man Hole Box,01-DAY,73.75,,,,,0.00,,,,0.00,No,NTS,National Trench Saftey
+MHB-8X10,8' X 10' X 10' Man Hole Box,03-MONTH,11.15,,,,,0.00,,,,0.00,No,NTS,National Trench Saftey
+MHB-8X10,8' X 10' X 10' Man Hole Box,ABR,,,,,,0.00,,,,0.00,No,,National Trench Saftey
+MHB-8X10,8' X 10' X 10' Man Hole Box,CA,,,,,,0.00,,,,0.00,No,,National Trench Saftey
+MHB-8X10,8' X 10' X 10' Man Hole Box,CB,,,,,,0.00,,,,0.00,No,,National Trench Saftey
+MSJ,WB Monostrand Stressing Jack,02-WEEK,25.00,,,,,0.00,,,,0.00,No,,
+MSJ,WB Monostrand Stressing Jack,01-DAY,,,,,,0.00,,,,0.00,No,,
+MSJ,WB Monostrand Stressing Jack,03-MONTH,,,,,,0.00,,,,0.00,No,,
+MSJ,WB Monostrand Stressing Jack,ABR,,,,,,0.00,,,,0.00,No,,
+MSJ,WB Monostrand Stressing Jack,CA,,,,,,0.00,,,,0.00,No,,
+MSJ,WB Monostrand Stressing Jack,CB,,,,,,0.00,,,,0.00,No,,
+OILA,Arrow Oil Trailer,02-WEEK,31.25,,,,,0.00,,,,0.00,No,,
+OILA,Arrow Oil Trailer,01-DAY,,,,,,0.00,,,,0.00,No,,
+OILA,Arrow Oil Trailer,03-MONTH,,,,,,0.00,,,,0.00,No,,
+OILA,Arrow Oil Trailer,ABR,,,,,,0.00,,,,0.00,No,,
+OILA,Arrow Oil Trailer,CA,,,,,,0.00,,,,0.00,No,,
+OILA,Arrow Oil Trailer,CB,,,,,,0.00,,,,0.00,No,,
+PC,PLATE COMPACTOR,02-WEEK,9.90,,D,3.00,6.00,18.00,,,,0.00,No,CAT,Cat Rental Equipment
+PC,PLATE COMPACTOR,01-DAY,,,D,3.00,6.00,18.00,,,,0.00,No,CAT,Cat Rental Equipment
+PC,PLATE COMPACTOR,03-MONTH,5.29,,D,3.00,6.00,18.00,,,,0.00,No,CAT,Cat Rental Equipment
+PC,PLATE COMPACTOR,ABR,,,D,3.00,6.00,18.00,,,,0.00,No,CAT,Cat Rental Equipment
+PC,PLATE COMPACTOR,CA,9.21,,D,3.00,6.00,18.00,,,,0.00,No,CAT,Cat Rental Equipment
+PC,PLATE COMPACTOR,CB,7.43,,D,3.00,6.00,18.00,,,,0.00,No,CAT,Cat Rental Equipment
+PCCWBCON,Concrete Walk-Behind Conformer,02-WEEK,43.75,,,,,0.00,,,,0.00,No,,
+PCCWBCON,Concrete Walk-Behind Conformer,01-DAY,,,,,,0.00,,,,0.00,No,,
+PCCWBCON,Concrete Walk-Behind Conformer,03-MONTH,,,,,,0.00,,,,0.00,No,,
+PCCWBCON,Concrete Walk-Behind Conformer,ABR,,,,,,0.00,,,,0.00,No,,
+PCCWBCON,Concrete Walk-Behind Conformer,CA,,,,,,0.00,,,,0.00,No,,
+PCCWBCON,Concrete Walk-Behind Conformer,CB,,,,,,0.00,,,,0.00,No,,
+PST,Pressure Test Equipment,02-WEEK,180.00,,,,,0.00,,,,0.00,No,,
+PST,Pressure Test Equipment,01-DAY,,,,,,0.00,,,,0.00,No,,
+PST,Pressure Test Equipment,03-MONTH,,,,,,0.00,,,,0.00,No,,
+PST,Pressure Test Equipment,ABR,,,,,,0.00,,,,0.00,No,,
+PST,Pressure Test Equipment,CA,,,,,,0.00,,,,0.00,No,,
+PST,Pressure Test Equipment,CB,,,,,,0.00,,,,0.00,No,,
+PVFEED,Paver Feeding Machine,02-WEEK,136.00,,,,,0.00,,,,0.00,No,,
+PVFEED,Paver Feeding Machine,01-DAY,,,,,,0.00,,,,0.00,No,,
+PVFEED,Paver Feeding Machine,03-MONTH,,,,,,0.00,,,,0.00,No,,
+PVFEED,Paver Feeding Machine,ABR,,,,,,0.00,,,,0.00,No,,
+PVFEED,Paver Feeding Machine,CA,,,,,,0.00,,,,0.00,No,,
+PVFEED,Paver Feeding Machine,CB,,,,,,0.00,,,,0.00,No,,
+PVSM,Sealcoat Machine,02-WEEK,150.00,,,,,0.00,,,,0.00,No,,
+PVSM,Sealcoat Machine,01-DAY,,,,,,0.00,,,,0.00,No,,
+PVSM,Sealcoat Machine,03-MONTH,,,,,,0.00,,,,0.00,No,,
+PVSM,Sealcoat Machine,ABR,,,,,,0.00,,,,0.00,No,,
+PVSM,Sealcoat Machine,CA,,,,,,0.00,,,,0.00,No,,
+PVSM,Sealcoat Machine,CB,,,,,,0.00,,,,0.00,No,,
+ROTOT-60,"60"" Rototiller",02-WEEK,12.93,,,,,0.00,,,,0.00,No,,
+ROTOT-60,"60"" Rototiller",01-DAY,,,,,,0.00,,,,0.00,No,,
+ROTOT-60,"60"" Rototiller",03-MONTH,,,,,,0.00,,,,0.00,No,,
+ROTOT-60,"60"" Rototiller",ABR,,,,,,0.00,,,,0.00,No,,
+ROTOT-60,"60"" Rototiller",CA,,,,,,0.00,,,,0.00,No,,
+ROTOT-60,"60"" Rototiller",CB,,,,,,0.00,,,,0.00,No,,
+S10,Super 10,02-WEEK,145.00,,,,,0.00,,,,0.00,No,,
+S10,Super 10,01-DAY,,,,,,0.00,,,,0.00,No,,
+S10,Super 10,03-MONTH,,,,,,0.00,,,,0.00,No,,
+S10,Super 10,ABR,,,,,,0.00,,,,0.00,No,,
+S10,Super 10,CA,,,,,,0.00,,,,0.00,No,,
+S10,Super 10,CB,,,,,,0.00,,,,0.00,No,,
+SAW,Sawcutter,02-WEEK,185.00,,,,,0.00,,,,0.00,No,,
+SAW,Sawcutter,01-DAY,,,,,,0.00,,,,0.00,No,,
+SAW,Sawcutter,03-MONTH,,,,,,0.00,,,,0.00,No,,
+SAW,Sawcutter,ABR,,,,,,0.00,,,,0.00,No,,
+SAW,Sawcutter,CA,,,,,,0.00,,,,0.00,No,,
+SAW,Sawcutter,CB,,,,,,0.00,,,,0.00,No,,
+SCAFFOLD,5' Rolling Scaffold Tower,02-WEEK,15.00,,,,,0.00,,,,0.00,No,,
+SCAFFOLD,5' Rolling Scaffold Tower,01-DAY,,,,,,0.00,,,,0.00,No,,
+SCAFFOLD,5' Rolling Scaffold Tower,03-MONTH,,,,,,0.00,,,,0.00,No,,
+SCAFFOLD,5' Rolling Scaffold Tower,ABR,,,,,,0.00,,,,0.00,No,,
+SCAFFOLD,5' Rolling Scaffold Tower,CA,,,,,,0.00,,,,0.00,No,,
+SCAFFOLD,5' Rolling Scaffold Tower,CB,,,,,,0.00,,,,0.00,No,,
+SCIS,26'Scissor Lift,02-WEEK,10.00,10.00,,100.00,,0.00,,,,0.00,No,,
+SCIS,26'Scissor Lift,01-DAY,,,,,,0.00,,,,0.00,No,,
+SCIS,26'Scissor Lift,03-MONTH,,,,,,0.00,,,,0.00,No,,
+SCIS,26'Scissor Lift,ABR,,,,,,0.00,,,,0.00,No,,
+SCIS,26'Scissor Lift,CA,,,,,,0.00,,,,0.00,No,,
+SCIS,26'Scissor Lift,CB,,,,,,0.00,,,,0.00,No,,
+SHLD-8X2,8' X 20' Shield Shore,02-WEEK,17.85,,,,,0.00,,,,0.00,No,,
+SHLD-8X2,8' X 20' Shield Shore,01-DAY,,,,,,0.00,,,,0.00,No,,
+SHLD-8X2,8' X 20' Shield Shore,03-MONTH,,,,,,0.00,,,,0.00,No,,
+SHLD-8X2,8' X 20' Shield Shore,ABR,,,,,,0.00,,,,0.00,No,,
+SHLD-8X2,8' X 20' Shield Shore,CA,,,,,,0.00,,,,0.00,No,,
+SHLD-8X2,8' X 20' Shield Shore,CB,,,,,,0.00,,,,0.00,No,,
+SHP&R,Shoring Pump & Release Tool,02-WEEK,1.15,,,,,0.00,,,,0.00,No,NTS,National Trench Saftey
+SHP&R,Shoring Pump & Release Tool,01-DAY,1.90,,,,,0.00,,,,0.00,No,NTS,National Trench Saftey
+SHP&R,Shoring Pump & Release Tool,03-MONTH,0.90,,,,,0.00,,,,0.00,No,NTS,National Trench Saftey
+SHP&R,Shoring Pump & Release Tool,ABR,,,,,,0.00,,,,0.00,No,,National Trench Saftey
+SHP&R,Shoring Pump & Release Tool,CA,,,,,,0.00,,,,0.00,No,,National Trench Saftey
+SHP&R,Shoring Pump & Release Tool,CB,,,,,,0.00,,,,0.00,No,,National Trench Saftey
+SL,210 L Skip Loader,02-WEEK,60.00,,D,2.50,6.00,15.00,,,,0.00,No,CAT,Cat Rental Equipment
+SL,210 L Skip Loader,01-DAY,,,D,2.50,6.00,15.00,,,,0.00,No,CAT,Cat Rental Equipment
+SL,210 L Skip Loader,03-MONTH,16.58,,D,2.50,6.00,15.00,,,,0.00,No,CAT,Cat Rental Equipment
+SL,210 L Skip Loader,ABR,,,D,2.50,6.00,15.00,,,,0.00,No,CAT,Cat Rental Equipment
+SL,210 L Skip Loader,CA,33.48,,D,2.50,6.00,15.00,,,,0.00,No,CAT,Cat Rental Equipment
+SL,210 L Skip Loader,CB,27.00,,D,2.50,6.00,15.00,,,,0.00,No,CAT,Cat Rental Equipment
+SLAF,SKIP LOADER ASPHALT FLOAT,02-WEEK,14.63,,D,,6.00,0.00,,,,0.00,No,CAT,Cat Rental Equipment
+SLAF,SKIP LOADER ASPHALT FLOAT,01-DAY,,,D,,6.00,0.00,,,,0.00,No,CAT,Cat Rental Equipment
+SLAF,SKIP LOADER ASPHALT FLOAT,03-MONTH,6.91,,D,,6.00,0.00,,,,0.00,No,CAT,Cat Rental Equipment
+SLAF,SKIP LOADER ASPHALT FLOAT,ABR,,,D,,6.00,0.00,,,,0.00,No,CAT,Cat Rental Equipment
+SLAF,SKIP LOADER ASPHALT FLOAT,CA,13.61,,D,,6.00,0.00,,,,0.00,No,CAT,Cat Rental Equipment
+SLAF,SKIP LOADER ASPHALT FLOAT,CB,10.97,,D,,6.00,0.00,,,,0.00,No,CAT,Cat Rental Equipment
+SNDBL,Sand Blaster,02-WEEK,6.50,,,,,0.00,,,,0.00,No,,
+SNDBL,Sand Blaster,01-DAY,,,,,,0.00,,,,0.00,No,,
+SNDBL,Sand Blaster,03-MONTH,,,,,,0.00,,,,0.00,No,,
+SNDBL,Sand Blaster,ABR,,,,,,0.00,,,,0.00,No,,
+SNDBL,Sand Blaster,CA,,,,,,0.00,,,,0.00,No,,
+SNDBL,Sand Blaster,CB,,,,,,0.00,,,,0.00,No,,
+SP2000,Super Paver 2000,02-WEEK,272.00,,D,3.75,6.00,22.50,,,,0.00,No,CAT,Cat Rental Equipment
+SP2000,Super Paver 2000,01-DAY,,,D,3.75,6.00,22.50,,,,0.00,No,CAT,Cat Rental Equipment
+SP2000,Super Paver 2000,03-MONTH,96.95,,D,3.75,6.00,22.50,,,,0.00,No,CAT,Cat Rental Equipment
+SP2000,Super Paver 2000,ABR,,,D,3.75,6.00,22.50,,,,0.00,No,CAT,Cat Rental Equipment
+SP2000,Super Paver 2000,CA,252.96,,D,3.75,6.00,22.50,,,,0.00,No,CAT,Cat Rental Equipment
+SP2000,Super Paver 2000,CB,204.00,,D,3.75,6.00,22.50,,,,0.00,No,CAT,Cat Rental Equipment
+STGR-12,"Stump Grinder - 12"" Deep",02-WEEK,50.00,,,,,0.00,,,,0.00,No,,
+STGR-12,"Stump Grinder - 12"" Deep",01-DAY,,,,,,0.00,,,,0.00,No,,
+STGR-12,"Stump Grinder - 12"" Deep",03-MONTH,,,,,,0.00,,,,0.00,No,,
+STGR-12,"Stump Grinder - 12"" Deep",ABR,,,,,,0.00,,,,0.00,No,,
+STGR-12,"Stump Grinder - 12"" Deep",CA,,,,,,0.00,,,,0.00,No,,
+STGR-12,"Stump Grinder - 12"" Deep",CB,,,,,,0.00,,,,0.00,No,,
+SWP,Skid Sweeper Attachment,02-WEEK,25.00,,,,,0.00,,,,0.00,No,,
+SWP,Skid Sweeper Attachment,01-DAY,,,,,,0.00,,,,0.00,No,,
+SWP,Skid Sweeper Attachment,03-MONTH,,,,,,0.00,,,,0.00,No,,
+SWP,Skid Sweeper Attachment,ABR,,,,,,0.00,,,,0.00,No,,
+SWP,Skid Sweeper Attachment,CA,,,,,,0.00,,,,0.00,No,,
+SWP,Skid Sweeper Attachment,CB,,,,,,0.00,,,,0.00,No,,
+TACKP,Tack Pot,02-WEEK,44.00,,,,,0.00,,,,0.00,No,,
+TACKP,Tack Pot,01-DAY,,,,,,0.00,,,,0.00,No,,
+TACKP,Tack Pot,03-MONTH,,,,,,0.00,,,,0.00,No,,
+TACKP,Tack Pot,ABR,,,,,,0.00,,,,0.00,No,,
+TACKP,Tack Pot,CA,,,,,,0.00,,,,0.00,No,,
+TACKP,Tack Pot,CB,,,,,,0.00,,,,0.00,No,,
+TB,Telebelt,02-WEEK,440.00,,,,,0.00,,,,0.00,No,,
+TB,Telebelt,01-DAY,,,,,,0.00,,,,0.00,No,,
+TB,Telebelt,03-MONTH,,,,,,0.00,,,,0.00,No,,
+TB,Telebelt,ABR,,,,,,0.00,,,,0.00,No,,
+TB,Telebelt,CA,,,,,,0.00,,,,0.00,No,,
+TB,Telebelt,CB,,,,,,0.00,,,,0.00,No,,
+TO&BT,Tack Oil & Boot Truck,02-WEEK,35.00,,,4.00,6.00,24.00,,1.00,6.00,6.00,No,,
+TO&BT,Tack Oil & Boot Truck,01-DAY,,,,,,0.00,,,,0.00,No,,
+TO&BT,Tack Oil & Boot Truck,03-MONTH,,,,,,0.00,,,,0.00,No,,
+TO&BT,Tack Oil & Boot Truck,ABR,,,,,,0.00,,,,0.00,No,,
+TO&BT,Tack Oil & Boot Truck,CA,,,,,,0.00,,,,0.00,No,,
+TO&BT,Tack Oil & Boot Truck,CB,,,,,,0.00,,,,0.00,No,,
+TR,Dump Trailer,02-WEEK,75.00,,,,,0.00,,,,0.00,No,,
+TR,Dump Trailer,01-DAY,,,,,,0.00,,,,0.00,No,,
+TR,Dump Trailer,03-MONTH,,,,,,0.00,,,,0.00,No,,
+TR,Dump Trailer,ABR,,,,,,0.00,,,,0.00,No,,
+TR,Dump Trailer,CA,,,,,,0.00,,,,0.00,No,,
+TR,Dump Trailer,CB,,,,,,0.00,,,,0.00,No,,
+TT,Tool Truck,02-WEEK,32.00,,,,,0.00,,,,0.00,No,,
+TT,Tool Truck,01-DAY,,,,,,0.00,,,,0.00,No,,
+TT,Tool Truck,03-MONTH,,,,,,0.00,,,,0.00,No,,
+TT,Tool Truck,ABR,,,,,,0.00,,,,0.00,No,,
+TT,Tool Truck,CA,,,,,,0.00,,,,0.00,No,,
+TT,Tool Truck,CB,,,,,,0.00,,,,0.00,No,,
+TV PAVER,Triple V  - Paving Mahine Operated,02-WEEK,725.00,,,,,0.00,,,,0.00,No,,
+TV PAVER,Triple V  - Paving Mahine Operated,01-DAY,,,,,,0.00,,,,0.00,No,,
+TV PAVER,Triple V  - Paving Mahine Operated,03-MONTH,,,,,,0.00,,,,0.00,No,,
+TV PAVER,Triple V  - Paving Mahine Operated,ABR,,,,,,0.00,,,,0.00,No,,
+TV PAVER,Triple V  - Paving Mahine Operated,CA,,,,,,0.00,,,,0.00,No,,
+TV PAVER,Triple V  - Paving Mahine Operated,CB,,,,,,0.00,,,,0.00,No,,
+V12,12 Yard Vac Truck (AJV1215),02-WEEK,340.00,,,,,0.00,,,,0.00,No,,
+V12,12 Yard Vac Truck (AJV1215),01-DAY,,,,,,0.00,,,,0.00,No,,
+V12,12 Yard Vac Truck (AJV1215),03-MONTH,,,,,,0.00,,,,0.00,No,,
+V12,12 Yard Vac Truck (AJV1215),ABR,,,,,,0.00,,,,0.00,No,,
+V12,12 Yard Vac Truck (AJV1215),CA,,,,,,0.00,,,,0.00,No,,
+V12,12 Yard Vac Truck (AJV1215),CB,,,,,,0.00,,,,0.00,No,,
+VACT,Vacuum Truck,02-WEEK,325.00,,,,,0.00,,,,0.00,No,,
+VACT,Vacuum Truck,01-DAY,,,,,,0.00,,,,0.00,No,,
+VACT,Vacuum Truck,03-MONTH,,,,,,0.00,,,,0.00,No,,
+VACT,Vacuum Truck,ABR,,,,,,0.00,,,,0.00,No,,
+VACT,Vacuum Truck,CA,,,,,,0.00,,,,0.00,No,,
+VACT,Vacuum Truck,CB,,,,,,0.00,,,,0.00,No,,
+VPH,Vacuum Truck (Pothole),02-WEEK,45.00,,,10.00,6.00,60.00,,1.00,5.00,5.00,No,,
+VPH,Vacuum Truck (Pothole),01-DAY,,,,,,0.00,,,,0.00,No,,
+VPH,Vacuum Truck (Pothole),03-MONTH,,,,,,0.00,,,,0.00,No,,
+VPH,Vacuum Truck (Pothole),ABR,,,,,,0.00,,,,0.00,No,,
+VPH,Vacuum Truck (Pothole),CA,,,,,,0.00,,,,0.00,No,,
+VPH,Vacuum Truck (Pothole),CB,,,,,,0.00,,,,0.00,No,,
+VTR-500,500 Gal Vaccum Trailer,02-WEEK,45.00,,,10.00,6.00,60.00,,1.00,5.00,5.00,No,,
+VTR-500,500 Gal Vaccum Trailer,01-DAY,,,,,,0.00,,,,0.00,No,,
+VTR-500,500 Gal Vaccum Trailer,03-MONTH,,,,,,0.00,,,,0.00,No,,
+VTR-500,500 Gal Vaccum Trailer,ABR,,,,,,0.00,,,,0.00,No,,
+VTR-500,500 Gal Vaccum Trailer,CA,,,,,,0.00,,,,0.00,No,,
+VTR-500,500 Gal Vaccum Trailer,CB,,,,,,0.00,,,,0.00,No,,
+W35,"Mill - 14"" Width 4"" Depth",02-WEEK,85.00,10.00,,,,0.00,,,,0.00,No,,
+W35,"Mill - 14"" Width 4"" Depth",01-DAY,,,,,,0.00,,,,0.00,No,,
+W35,"Mill - 14"" Width 4"" Depth",03-MONTH,,,,,,0.00,,,,0.00,No,,
+W35,"Mill - 14"" Width 4"" Depth",ABR,,,,,,0.00,,,,0.00,No,,
+W35,"Mill - 14"" Width 4"" Depth",CA,,,,,,0.00,,,,0.00,No,,
+W35,"Mill - 14"" Width 4"" Depth",CB,,,,,,0.00,,,,0.00,No,,
+W50,"Mill - 20"" Width 8"" Depth",02-WEEK,37.50,10.00,,,,0.00,,,,0.00,No,,
+W50,"Mill - 20"" Width 8"" Depth",01-DAY,,,,,,0.00,,,,0.00,No,,
+W50,"Mill - 20"" Width 8"" Depth",03-MONTH,,,,,,0.00,,,,0.00,No,,
+W50,"Mill - 20"" Width 8"" Depth",ABR,,,,,,0.00,,,,0.00,No,,
+W50,"Mill - 20"" Width 8"" Depth",CA,,,,,,0.00,,,,0.00,No,,
+W50,"Mill - 20"" Width 8"" Depth",CB,,,,,,0.00,,,,0.00,No,,
+WB,TRAILER WATER 500G,02-WEEK,25.00,,,,,0.00,,,,0.00,No,CAT,Cat Rental Equipment
+WB,TRAILER WATER 500G,01-DAY,,,,,,0.00,,,,0.00,No,CAT,Cat Rental Equipment
+WB,TRAILER WATER 500G,03-MONTH,5.07,,,,,0.00,,,,0.00,No,CAT,Cat Rental Equipment
+WB,TRAILER WATER 500G,ABR,,,,,,0.00,,,,0.00,No,CAT,Cat Rental Equipment
+WB,TRAILER WATER 500G,CA,23.25,,,,,0.00,,,,0.00,No,CAT,Cat Rental Equipment
+WB,TRAILER WATER 500G,CB,18.75,,,,,0.00,,,,0.00,No,CAT,Cat Rental Equipment
+WCHP,Wood Chipper,02-WEEK,100.00,,,,,0.00,,,,0.00,No,,
+WCHP,Wood Chipper,01-DAY,,,,,,0.00,,,,0.00,No,,
+WCHP,Wood Chipper,03-MONTH,,,,,,0.00,,,,0.00,No,,
+WCHP,Wood Chipper,ABR,,,,,,0.00,,,,0.00,No,,
+WCHP,Wood Chipper,CA,,,,,,0.00,,,,0.00,No,,
+WCHP,Wood Chipper,CB,,,,,,0.00,,,,0.00,No,,
+WT2,WATER TRUCK 2000G,02-WEEK,41.00,,D,3.12,6.00,18.72,,,,0.00,No,CAT,Cat Rental Equipment
+WT2,WATER TRUCK 2000G,01-DAY,,,D,3.12,6.00,18.72,,,,0.00,No,CAT,Cat Rental Equipment
+WT2,WATER TRUCK 2000G,03-MONTH,17.66,,D,3.12,6.00,18.72,,,,0.00,No,CAT,Cat Rental Equipment
+WT2,WATER TRUCK 2000G,ABR,,,D,3.12,6.00,18.72,,,,0.00,No,CAT,Cat Rental Equipment
+WT2,WATER TRUCK 2000G,CA,38.13,,D,3.12,6.00,18.72,,,,0.00,No,CAT,Cat Rental Equipment
+WT2,WATER TRUCK 2000G,CB,30.75,,D,3.12,6.00,18.72,,,,0.00,No,CAT,Cat Rental Equipment
+WT4,WATER TRUCK 4000G,02-WEEK,185.00,,D,,6.00,0.00,,,,0.00,No,CAT,Cat Rental Equipment
+WT4,WATER TRUCK 4000G,01-DAY,,,D,6.25,6.00,37.50,,,,0.00,No,CAT,Cat Rental Equipment
+WT4,WATER TRUCK 4000G,03-MONTH,29.72,,D,6.25,6.00,37.50,,,,0.00,No,CAT,Cat Rental Equipment
+WT4,WATER TRUCK 4000G,ABR,,,D,6.25,6.00,37.50,,,,0.00,No,CAT,Cat Rental Equipment
+WT4,WATER TRUCK 4000G,CA,64.17,,D,6.25,6.00,37.50,,,,0.00,No,CAT,Cat Rental Equipment
+WT4,WATER TRUCK 4000G,CB,51.75,,D,6.25,6.00,37.50,,,,0.00,No,CAT,Cat Rental Equipment

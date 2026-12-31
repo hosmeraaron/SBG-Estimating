@@ -1,0 +1,57 @@
+code,description,vendor_code,vendor_name,unit_cost,last_cost_change
+CMH,Cold Mix Haul,SBG,South Bay Grading,155.0000,10/10/2024
+HMH,Hot Mix Haul,SBG,South Bay Grading,155.0000,10/10/2024
+TRR-SC,Seal Coat Trailer Rental,RGI,REED & GRAHAM INC.,850.0000,12/18/2026
+AH,Agg Haul,SBG,South Bay Grading,150.0000,10/10/2024
+STR-TN,Strippings Off Haul - Per Ton,PRLLC,"Pacific Rig, LLC",111.0000,6/12/2025
+HKR,Haul K-Rail,SEQA,Sequoia Civil,400.0000,6/25/2025
+"14""","14"" Mil",PAPE,Pape Machinery,"3,400.0000",7/01/2025
+"20""","20"" Mill",PAPE,Pape Machinery,"5,500.0000",7/01/2025
+BDOH,Building Debris Offhaul,GST,Golden State Trucking,"2,090.0000",10/23/2024
+BDOH,Building Debris Offhaul,SBG,South Bay Grading,"2,500.0000",3/18/2025
+BIO,Bioswale Soil,SBG,South Bay Grading,950.0000,10/24/2024
+BRICK,Brick Offhaul,GD,Grizzly Demolition,"1,500.0000",12/18/2024
+COH,Concrete/AC Offhaul,CMAT,"California Materials, Inc.",140.0000,2/14/2025
+COH,Concrete/AC Offhaul,GR,Graniterock,750.0000,2/19/2025
+COH,Concrete/AC Offhaul,GST,Golden State Trucking,450.0000,10/22/2024
+COH,Concrete/AC Offhaul,SBG,South Bay Grading,500.0000,10/22/2024
+GW,Green Waste Load,CMAT,"California Materials, Inc.","1,100.0000",2/13/2025
+GW,Green Waste Load,GD,Grizzly Demolition,"1,000.0000",1/16/2025
+GW,Green Waste Load,SBG,South Bay Grading,"1,000.0000",2/19/2025
+GW,Green Waste Load,TEJ,Tej Trucking,465.0000,2/19/2025
+LIME,Contaminated Soil,SBG,South Bay Grading,750.0000,1/16/2025
+MISC,Nathan Bldg Mat,GD,Grizzly Demolition,"1,500.0000",4/04/2025
+MISCOH,Miscellaneous Off Haul,SBG,South Bay Grading,500.0000,9/12/2025
+SOH,Dirt Offhaul,A1T,A1 Trucking,340.0000,2/13/2025
+SOH,Dirt Offhaul,CMAT,"California Materials, Inc.",161.0000,9/03/2025
+SOH,Dirt Offhaul,GST,Golden State Trucking,160.0000,9/05/2025
+SOH,Dirt Offhaul,SBG,South Bay Grading,500.0000,3/05/2026
+SOH,Dirt Offhaul,SEQA,Sequoia Civil,385.0000,6/25/2025
+SOH,Dirt Offhaul,TEJ,Tej Trucking,450.0000,3/12/2025
+STRP,Strippings Offhaul,CMAT,"California Materials, Inc.",399.0000,9/03/2025
+STRP,Strippings Offhaul,GST,Golden State Trucking,650.0000,12/05/2024
+STRP,Strippings Offhaul,SBG,South Bay Grading,650.0000,8/16/2025
+STRP,Strippings Offhaul,TEJ,Tej Trucking,450.0000,12/06/2024
+FILL,Fill Dirt Budget,PRLLC,"Pacific Rig, LLC",100.0000,12/01/2025
+10WH,10 Wheeler Haul,SBG,South Bay Grading,145.0000,10/10/2024
+40FB,40 Foot Flatbed,SEQA,Sequoia Civil,150.0000,1/28/2025
+BOB,Bobtail,SBG,South Bay Grading,65.0000,6/04/2025
+BOB-PW,Bobtail - Prevailing Wage,SBG,South Bay Grading,80.0000,7/22/2025
+BRM,Sweeper Truck,SBG,South Bay Grading,180.0000,10/25/2024
+DBBM,Double-Bottom Dump,A1T,A1 Trucking,135.0000,6/04/2025
+DBBM,Double-Bottom Dump,CMAT,"California Materials, Inc.",135.0000,9/03/2025
+DBBM,Double-Bottom Dump,SBG,South Bay Grading,150.0000,8/16/2025
+DBBM-PW,Double Bottom Dump - Prevailing Wage,SBG,South Bay Grading,150.0000,
+ED,End Dump,SBG,South Bay Grading,165.0000,10/10/2024
+LB,Low Bed Truck,SBG,South Bay Grading,100.0000,10/10/2024
+S10,Super 10,CMAT,"California Materials, Inc.",140.0000,9/04/2025
+S10,Super 10,GST,Golden State Trucking,140.0000,11/18/2025
+S10,Super 10,PRLLC,"Pacific Rig, LLC",125.0000,6/12/2025
+S10,Super 10,PROAGG,Pro Aggregate,160.0000,9/27/2025
+S10,Super 10,SBG,South Bay Grading,150.0000,10/03/2025
+S10,Super 10,TVW,Tri Valley Water,145.0000,4/08/2026
+S10,Super 10,VUL,Vulcan Materials,150.0000,12/07/2026
+S10-PW,Super 10 - Prevailing Wage,GST,Golden State Trucking,172.0000,1/21/2026
+S10-PW,Super 10 - Prevailing Wage,PRLLC,"Pacific Rig, LLC",145.0000,12/16/2026
+S10-PW,Super 10 - Prevailing Wage,SBG,South Bay Grading,175.0000,1/21/2026
+TRSF-PW,Transfer Truck - Prevailing Wage,SBG,South Bay Grading,165.0000,11/14/2025

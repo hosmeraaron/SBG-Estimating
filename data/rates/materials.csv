@@ -1,0 +1,346 @@
+index,group,sub_group,code,code_note,description,um,id_no,const_mat,percent_usage,conv_weight,weight_per_unit,weight_um,id_width,id_height,wall_dim,dim_um,length,vendor_row_count
+000,AC,AC + DEL,ACDEL,,HMA With Delivery,Ton,,,,,,,,,,,,1
+001,AC,ACF,OKPS,,Over Kote Pavment Sealer,GAL,,,,,,,,,,,,1
+002,AC,ACF,OKPS-L,,Over Kote Pavement Sealer w/ 2% Latex,GAL,,,,,,,,,,,,1
+003,AC,ACOIL,SS-1H,,SS-1H Emulsion,GAL,,,,,,,,,,,,2
+004,AC,CMA,CMAP,,Cold Mix Asphalt (Plug),TN,,,,,,,,,,,,1
+005,AC,HMA,HMA-CA,,Class A HMA,TN,,,,,,,,,,,,9
+006,AC,HMA,HMA-CB,,Class B HMA,TN,,,,,,,,,,,,2
+007,AC,HMA,SHMA,,Standard Hot Mix AC,TN,,,,,,,,,,,,5
+008,AGG,AB,DG-S,,Decomposed Granite With Solidifier,CY,,,,1.50,1.50,TN,,,,,,2
+009,AGG,AB,RC2,,Recycled Class 2 Material,TN,,,,1.66,,,,,,,,21
+010,AGG,AB,RC2T,,Recyceld Class 2 AB Trucked,TN,,,,1.66,,TN,,,,,,6
+011,AGG,AB,VC2,,Virgin Class 2,TN,,,,1.96,,,,,,,,8
+012,AGG,AB,VC2T,,Virgin Class II AB Trucked,TN,,,,1.96,,,,,,,,2
+013,AGG,COB,COB,,Bioswale Cobble,TN,,,,,,,,,,,,3
+014,AGG,GRVL,4IN-,,"4"" Minus (GR ASTM #2 Alt)",TN,,,,,,,,,,,,1
+015,AGG,GRVL,CR-1/2,,"1/2"" Crushed Rock",TN,,,,,,,,,,,,1
+016,AGG,GRVL,DR,,Drain Rock,TN,,,,1.36,,,,,,,,4
+017,AGG,GRVL,NO02,,ASTM #02 Stone,TN,,,,,,,,,,,,1
+018,AGG,GRVL,NO57,,ASTM #57 Stone,TN,,,,,,,,,,,,2
+019,AGG,GRVL,PEAG,,Pea Gravel,TN,,,,,,,,,,,,1
+020,AGG,GRVL,PG,,Pea Gravel,CY,,,,,,,,,,,,1
+021,AGG,PERM,2P,,Class II Permeable,TN,,,,1.65,,,,,,,,9
+022,AGG,PZ,3/8MIN-T,,"3/8"" Minus - Trucked",TN,,,,,,,,,,,,2
+023,AGG,PZ,F-SILVC,,Silva Cell Fill,TN,,,,,,,,,,,,1
+024,AGG,PZ,SNDBL,,Sandblasting Sand,SF,,,,,,,,,,,,1
+025,AGG,PZ,UT,,Utility Sand,TN,,,,1.54,,,,,,,,4
+026,AGG,PZ,UTT,,Utility Trench Sand Trucked,TN,,,,1.54,,TN,,,,,,2
+027,AGG,ROCK,C11RSP,,Class XI Rip Rap,TN,,,,,,,,,,,,1
+028,AGG,ROCK,C1RSP,,Class I RSP,TN,,,,1.20,,,,,,,,1
+029,AGG,ROCK,C2RSP,,Class II Rip-Rap,TN,,,,,,,,,,,,1
+030,AGG,ROCK,C5RSP,,Class V RSP,TN,,,,,,,,,,,,1
+031,AGG,ROCK,GR,,Gabion Rock (Size Varies),TN,,,,1.50,,,,,,,,1
+032,AGG,STRUCT,38CON,,"3/8"" Con Mix",TN,,,,1.96,,,,,,,,1
+033,AGG,STRUCT,GFM,,General Fill Material,TN,,,,,,,,,,,,1
+034,AGG,STRUCT,MSE,,Mechanically Stabilized Soil,TN,,,,,,,,,,,,2
+035,AGG,STRUCT,NEFM,,Non-Expansive Fill Material,CY,,,,,,,,,,,,2
+036,AGG,TRT,PPDG,,Polypavement,SF,,,,,,,,,,,,1
+037,BIO-S,BIO,BKMCH,,Bark Mulch,CY,,,,,,,,,,,,1
+038,BIO-S,BIO,BS,,Bioswale Soil,CY,,,,,,,,,,,,5
+039,BIO-S,RTBR,RB18X24-.08,last visible character sits against the Code column border,"Root Barrier 18"" X 24"" - .085 Mil",EA,,,,,,,,,,,,1
+040,BOLL,GALV,"8"" SLV",,"8"" Galv Sleeve",EA,,,,,,,,,,,,1
+041,BOLL,NG,"6"" DIAM",,"6"" Diameter",EA,,,,,,,,,,,,1
+042,CON,ADD,AD-MISC,,"Addative, Misc",CY,,,,,,,,,,,,1
+043,CON,CALT,FRC40,,"Fiber Reinforced Concrete 4,000 PSI",CY,,,,,,,,,,,,1
+044,CON,CALT,PCC25,,"2,500 PSI Concrete",CY,,,,,,,,,,,,2
+045,CON,CALT,PCC30,,"3,000 PSI Concrete",CY,,,,,,,,,,,,5
+046,CON,CALT,PCC35,,"Caltrans 3,500 PSI",CY,,,100.00,,,,,,,,,4
+047,CON,CALT,PCC40,,"Caltrans 4,000 PSI",CY,,,,,,,,,,,,14
+048,CON,CALT,PCC45,,"Caltrans 4,500 PSI",CY,,,,,,,,,,,,7
+049,CON,COLOR,CHE,,Chestnut Color ADD,CY,,,,,,,,,,,,1
+050,CON,COLOR,DC#5237S,,Davis Color #5237: Sandstone,CY,,,,,,,,,,,,1
+051,CON,COLOR,DC#641FB,,Davis Color #641: Flagstone Brown,CY,,,,,,,,,,,,2
+052,CON,COLOR,DC#641SS,,Davis Color #641: Sequoia Sand,CY,,,,,,,,,,,,2
+053,CON,COLOR,FGRY,,French Grey,CY,,,,,,,,,,,,1
+054,CON,COLOR,NGRY,,Natural Grey,CY,,,,,,,,,,,,1
+055,CON,COLOR,SLVSMK,,Silversmoke,CY,,,,,,,,,,,,1
+056,CON,FINISH,CUR-B,,Curing Compound - Burling,LS,,,,,,,,,,,,1
+057,CON,FINISH,CUR-SP,,Spray Cure,SF,,,,,,,,,,,,1
+058,CON,FINISH,ELD,,El Dorado Bomanite,CY,,,,,,,,,,,,1
+059,CON,FINISH,HDDRYF,,Heavy Duty Dry Finish,SF,,,,,,,,,,,,1
+060,CON,FINISH,LDRYF,,Light Dry Finish,SF,,,,,,,,,,,,1
+061,CON,FINISH,PGRSN,,Pigmented Resin,SF,,,,,,,,,,,,1
+062,CON,FINISH,TC#5,,Top-Cast #5 - 5 Gal Bucket,EA,,,,,,,,,,,,1
+063,CON,PCCWASH,PCCWASH,,Concrete Washout,EA,,,,,,,,,,,,1
+064,CON,SLRY,SLRY,,Slurry,CY,,,,,,,,,,,,1
+065,CON,TRNC,PCTDT,,Pre-Cast Trunc Dome Tile,EA,,,,,,,,,,,,1
+066,CON,TRNC,SSIK-30,,30 SF Safetystep Install Kit,EA,,,,,,,,,,,,2
+067,CON,TRNC,TD-CIP3X5,,Cast-In-Place 3' X 5' Truncated Dome,EA,,,,,,,,,,,,2
+068,CON,TRNC,TD-SO3X10,,Stick-On 3' X 10' Truncated Domes,EA,,,,,,,,,,,,2
+069,CON,TRNC,TD-SO3X5,,Stick-On 3' X 5' Truncated Domes,EA,,,,,,,,,,,,2
+070,CON,TRNC,TDCP,,Truncated Domes,SF,,,,,,,,,,,,2
+071,CON,VB,1KNBP,,"1,000 SF Vapor Barrier Plug",ROLL,,,,,,,,,,,,1
+072,CON,VB,STG-A-15,,Stego Class A - 15 MIL - 14'x140',ROLL,,,,,,,,,,,,1
+073,DBY,2IN,2DB,,"2 1/4"" Dobie",EA,,,,,,,,,,,,2
+074,EC,FF,GENFF,,Generic Filter Fabric,ROLL,,,,,,,,,,,,2
+075,EC,GB,GBF,,Gravel Bag Filled,EA,,,,,,,,,,,,2
+076,EC,MAT,6WP-I,,6' Willow Poles (Installed),EA,,,,,,,,,,,,1
+077,EC,MAT,C700BN-8X4,last visible character sits against the Code column border,Bionet Erosion Control Blanket - 8' X 45',EA,,,,,,,,,,,,1
+078,EC,MAT,COIR,,Coir Mat,SF,,,,,,,,,,,,1
+079,EC,MAT,JUTE,,Jute Neting,SF,,,,,,,,,,,,1
+080,EC,MAT,KW1K,,"KoirWrap 1000 (1,080 SF)",ROLL,,,,,,,,,,,,2
+081,EC,MAT,RUMNP,,Rumble Plate,MO,,,,,,,,,,,,2
+082,EC,MAT,WASHOUT,,Concrete Washout,EA,,,,,,,,,,,,1
+083,EC,MAT,WH3X4,,"Witch Hat, 3' X 4'",EA,,,,,,,,,,,,1
+084,EC,MAT,WH5X5,,"Witch Hat, 5' X 5'",EA,,,,,,,,,,,,1
+085,EC,MISC,PCCW,,Concrete Washout,EA,,,,,,,,,,,,1
+086,EC,SIF,SIF,,Silt Fence,LF,,,,,,,,,,,,2
+087,EC,SIF,SIF-R,,Silt Fence - Reinforced,LF,,,,,,,,,,,,1
+088,EC,VIS,100X40,,Black Visqueen 100'x40',EA,,,,,,,,,,,,1
+089,EC,VIS,30M-24X36,,PVC 30 Mil 24' X 36',EA,,,,,,,,,,,,1
+090,EC,VIS,30M-30X102,,PVC 30 Mil 30'x102',EA,,,,,,,,,,,,1
+091,EC,VIS,6100X20C,,6 Mil Clear Visqueen 100'x20',EA,,,,,,,,,,,,1
+092,EC,VIS,6100X40C,,6 Mil Clear Visqueen 100'x40',EA,,,,,,,,,,,,1
+093,EC,WAT,ESST5,,"Excelsior Silt Sifter Tube, 5' Lengths",EA,,,,,,,,,,,,1
+094,EC,WAT,WAT,,Wattle,LF,,,,,,,,,,,,1
+095,EDGE,STL,A36,,"3-1/2"" X 3-1/2"" X 1/4"" Galvanized A36 Steel Angle",LF,,,,,,,,,,,,1
+096,EDGE,STL,DE,,DuraEdge,EA,,,,,,,,,,,16.00,2
+097,EDGE,STL,STRIP,,"2"" Perforated Galvanized Steel Closure Strip, SAD",LF,,,,,,,,,,,,1
+098,EDGE,STL,STUD,,"3/8"" x 6-1/8"" HEADED STUDS (100 EA)",EA,,,,,,,,,,,,1
+099,FENCE,FPOST,TPST7,,7' T-Posts,EA,,,,,,,,,,,,1
+100,FENCE,FPOST,UPST6,,6' Steel U Post,EA,,,,,,,,,,,,1
+101,FENCE,TEMP,SNFW,,Orange Snow Fencing,LF,,,,,,,,,,,,1
+102,FORM,ANCH,XMA,,XM Anchorages,EA,,,,,,,,,,,,1
+103,FORM,EJ,1IN,,"1""X36""X10'",EA,,,,,,,,,,,,1
+104,FORM,EJ,ADH,,13.5 OZ Tube,EA,,,,,,,,,,,,1
+105,FORM,EJ,EJ-.5X6,,"1/2"" X 6 X 10 Expansion Joint",LF,,,,,,,,,,,,1
+106,FORM,EJ,ROD,,"3/4""X1""X16.5'",EA,,,,,,,,,,,,1
+107,FORM,EPXY,HITHY200R,,Hilti HIT-HY 200R V3 Injectable Mortar - 11.16 Oz,EA,,,,,,,,,,,,1
+108,FORM,FSTNR,15LBS,,15 Lb Box Of Fasteners,EA,,,,,,,,,,,,1
+109,FORM,FSTNR,DUP,,Duplex Nails,EA,,,,,,,,,,,,1
+110,FORM,LUM,1.25PLY,,"1.25"" Plywood",EA,,,,,,,,,,,,1
+111,FORM,LUM,2X10,,2x10,EA,,,,,,,,,,,,1
+112,FORM,LUM,2X12,,2x12,EA,,,,,,,,,,,,1
+113,FORM,LUM,2X12-PT,,"2""X12""X20' Ground Contact Pressure Treated",EA,,,,,,,,,,,,1
+114,FORM,LUM,2X12PTDF,,"2"" X 12"" X 20' Pressure Treated Douglas Fir",EA,,,,,,,,,,,,1
+115,FORM,LUM,2X4,,2x4,EA,,,,,,,,,,,,1
+116,FORM,LUM,2X4X10RW,,"2""X4""X10' Redwood",EA,,,,,,,,,,,,1
+117,FORM,LUM,2X6,,2x6,EA,,,,,,,,,,,,1
+118,FORM,LUM,2X6-DF#1,,"2"" X 6"" X 20' Douglass Fir - Select Structural #1",EA,,,,,,,,,,,,1
+119,FORM,LUM,2X6RW,,"2""x6""X20' Redwood",EA,,,,,,,,,,,,1
+120,FORM,LUM,2X8,,2x8,EA,,,,,,,,,,,,1
+121,FORM,LUM,3.5X15GLB-L,last visible character sits against the Code column border,"3-1/2"" X 15"" Glu Lam Beam - Per LF",LF,,,,,,,,,,,,1
+122,FORM,LUM,34PLY,,"3/4"" CDX Plywood",EA,,,,,,,,,,,,2
+123,FORM,LUM,3X12PT,,"3"" X 12"" X 20' Pressure Treated",EA,,,,,,,,,,,,2
+124,FORM,LUM,4X4,,"10' 4""X4"" Douglas Fir",EA,,,,,,,,,,,,1
+125,FORM,LUM,4X4X16,,"16' 4""X4"" Douglas Fir",EA,,,,,,,,,,,,1
+126,FORM,LUM,4X8,,4x8,EA,,,,,,,,,,,,1
+127,FORM,LUM,4X8PT,,"10'x4""x8"" PTDF",EA,,,,,,,,,,,,2
+128,FORM,LUM,6X6,,"6'x6""x6"" Cedar Posts",EA,,,,,,,,,,,,2
+129,FORM,LUM,8X8PTDF-LF,,"8"" X 8"" PT Douglass Fir - Per Foot",LF,,,,,,,,,,,,1
+130,FORM,LUM,BBD12,,"12"" Bender Board X 16'",EA,,,,,,,,,,,,1
+131,FORM,LUM,BLI,,Deck Block,EA,,,,,,,,,,,,1
+132,FORM,LUM,SPLIT,,"10'x2""x4"" Cedar Split Rail",EA,,,,,,,,,,,,2
+133,FORM,LUM,TREX-SIG,,Trex Signature 20',EA,,,,,,,,,,,,1
+134,FORM,MISC,PCCBKT,,Concrete Bucket,EA,,,,,,,,,,,,1
+135,FORM,MISC,STP-BRK,,Concrete Stamp - Brick,EA,,,,,,,,,,,,1
+136,FORM,RFM,#3,,#3 Bar,LB,,,,,,,,,,,,1
+137,FORM,RFM,#3S,,20' Stick #3 Bar,EA,,,,,,,,,,,,1
+138,FORM,RFM,#4,,#4 Bar,LB,,,,,,,,,,,,1
+139,FORM,RFM,#4D,,#4 Dowel,LF,,,,,,,,,,,,1
+140,FORM,RFM,#4S,,20' Stick #4 Bar,EA,,,,,,,,,,,,2
+141,FORM,RFM,#5,,#5 Bar,LB,,,,,,,,,,,,1
+142,FORM,RFM,#5S,,"#5 Bar, 20' Stick",EA,,,,,,,,,,,,2
+143,FORM,RFM,#6,,#6 Bar,LB,,,,,,,,,,,,1
+144,FORM,RFM,#7,,#7 Bar,LB,,,,,,,,,,,,1
+145,FORM,RFM,1/2PT,,"(1/2"") strands 7-strand, low-relaxation PT tendons",LF,,,,,,,,,,,,1
+146,FORM,RFM,10-6X6WWN,,"10 Guage 6"" X 6"" Welded Wire Mesh",SF,,,,,,,,,,,,1
+147,FORM,RFM,8-6X6WWM,,"8 Guage 6""X6"" Welded Wire Mesh",SF,,,,,,,,,,,,1
+148,FORM,RFM,EPXY,,Epoxy,EA,,,,,,,,,,,,1
+149,FORM,RFM,RBCG-1X5.5,,"Rebar Cage - 1' x 5'-7""",EA,,,,,,,,,,,,1
+150,FORM,RFM,RBQT,,Rebar Quote,LS,,,,,,,,,,,,1
+151,FORM,SONO,"24""D",,"24"" Diameter",LF,,,,,,,,,,,,1
+152,FORM,SONO,"36""D",,"36"" Diameter",LF,,,,,,,,,,,,1
+153,FORM,SONO,SONO-18,,"18"" Diameter Sonotube",LF,,,,,,,,,,,,1
+154,FORM,STK,MS,,Metal Stakes (Each),EA,,,,,,,,,,,,1
+155,FORM,STK,RWS-2X4X1,,"Redwood Stake (25) - 2"" X 4"" X 18""",EA,,,,,,,,,,,,1
+156,FORM,STK,WS,,Wood Stakes (Bundle Of 30),EA,,,,,,,,,,,,1
+157,FORM,STK,WS20-2X4X2,last visible character sits against the Code column border,"2"" X 4"" X 24"" Wood Stakes (20 Ct)",EA,,,,,,,,,,,,1
+158,FORM,WIRE,TIEWIRE,,Tie Wire,EA,,,,,,,,,,,,2
+159,FORM,WS,9RING7R,,"9"" 7 Rib W/ Ring",ROLL,,,,,,,,,,,,1
+160,GEO,GCD,GCD,,Geocomposite Wall Drain,SF,,,,,,,,,,,,1
+161,GEO,RGI,HDPE40M,,40 Mil HDPE Liner,SF,,,,,,,,,,,,1
+162,GEO,RGI,RG40N-500S,,RG40N 12.5' X 360' Mirafi 140N Equal,ROLL,,,,,,,,,,,,1
+163,GEO,RGI,RG4X4HP,,RGI Mirafi HP570 Equal (15' X 300'),ROLL,,,,,,,,,,,,1
+164,GEO,SOLM,M140N,,Mirafi 140N 12.5' X 360',ROLL,,,,,,,,,,,,2
+165,GEO,SOLM,M160N,,Mirafi 160N,ROLL,,,,,,,,,,,,1
+166,GEO,SOLM,MG2XT,,Miragrid 2XT (12' X 150'),ROLL,,,,,,,,,,,,1
+167,GEO,SOLM,MHP570,,Mirafi HP570 (15' X 300'),ROLL,,,,,,,,,,,,1
+168,GEO,SOLM,PM-PMG4-1,last visible character sits against the Code column border,4.17' X 150' Petromat MPG4-100,ROLL,,,,,,,,,,,,1
+169,GEO,TEN,BX1100,,BX1100 (12.5' X 328'),EA,,,,,,,,,,,,1
+170,GEO,TEN,BX1200,,BX1200 (12.5'x246'),EA,,,,,,,,,,,,1
+171,GEO,TEN,NX650,,NX650 (12.5' X 262.5'),EA,,,,,,,,,,,,1
+172,GEO,TEN,NX750,,Tensar Interax NX750 (12.5' X 197'),ROLL,,,,,,,,,,,,3
+173,HDW,BOLT,CB10,,"10"" 1/2"" Carriage Bolt",EA,,,,,,,,,,,,1
+174,HDW,ENERGY,200-12/3EC,,200' 12/3 Extension Cord,EA,,,,,,,,,,,,1
+175,HDW,ENERGY,H7KG,,Honda 7000 Generator,EA,,,,,,,,,,,,1
+176,HDW,NUT,12NUT,,"1/2"" Nut",EA,,,,,,,,,,,,1
+177,HDW,SCRW,12X3,,Self Tappers,BX,,,,,,,,,,,,1
+178,HDW,SCRW,3DSV,,"3"" T25 Deck Screw (770)",BX,,,,,,,,,,,,1
+179,HDW,SCRW,4DSV,,"4"" T25 Deck Screw (50)",BX,,,,,,,,,,,,1
+180,HDW,SIMP,LB,,"2""X1 1/2"" ZMAX",EA,,,,,,,,,,,,1
+181,HDW,WASH,12WASH,,"1/2"" Washer",EA,,,,,,,,,,,,1
+182,HNDTL,HCUT,SAWZ,,Sawzall,EA,,,,,,,,,,,,1
+183,HNDTL,MPCT,SLDG-10,,10 LB Sledge Hammer,EA,,,,,,,,,,,,1
+184,HNDTL,MPCT,TPSTDVR,,T-Post Driver,EA,,,,,,,,,,,,1
+185,LS,BKRK,2BK-R-G,,"2 Bike, Ring, Galvanized",EA,,,,,,,,,,,,1
+186,LS,GRASS,WAG,,Wild Ass Grass (50lb),EA,,,,,,,,,,,,1
+187,LUM,FINE,BLKLOC,,Black Locust,LS,,,,,,,,,,,,1
+188,LUM,REDWOOD,6X2S4SRDW,,"6"" X 2"" X 20' Redwood S4S",EA,,,,,,,,,,,,1
+189,MSCMAT,FUEL,FUEL,,Fuel,GAL,,,,,,,,,,,,1
+190,MSCMAT,GLUE,HIT500-11,,Hilti HIT-RE 500 V3 Expoxy Anchors - 11.16 Oz,EA,,,,,,,,,,,,2
+191,MSCMAT,GLUE,MSGLU,,Misc Glue,GAL,,,,,,,,,,,,1
+192,MSCMAT,GROUT,GROUT,,Grout,EA,,,,,,,,,,,,1
+193,MSCMAT,GROUT,NSGRT,,Non-Shrink Grout,EA,,,,,,,,,,,,1
+194,MSCMAT,MISC,CRRIGG,,Rigging,LS,,,,,,,,,,,,1
+195,MSCMAT,MISC,FBN-25W6D,,Fish Block Net - 25' Wide X 6' Deep,EA,,,,,,,,,,,,1
+196,MSCMAT,MISC,HRDW,,Hardware,EA,,,,,,,,,,,,11
+197,MSCMAT,MISC,HW-BR,,Bridge Hardware,EA,,,,,,,,,,,,1
+198,MSCMAT,MISC,MISC,,Misc Materials,LS,,,,,,,,,,,,2
+199,MSCMAT,MISC,PDBRG,,Pedestrian Bridge,LS,,,,,,,,,,,,1
+200,MSCMAT,MISC,SP,,"Sign Post 238""",EA,,,,,,,,,,,,1
+201,MSCMAT,MISC,SSVENT,,Sanitary Sewer Vent Pipe,LF,,,,,,,,,,,,1
+202,MTL,ANCH,ANBE,,Anchor Bolt Embeds,EA,,,,,,,,,,,,2
+203,MTL,BLLDS,BOL-6X8,,"6"" @ 8'L Pipe Bollard",EA,,,,,,,,,,,,1
+204,MTL,RFM,BRGASM,,Bearing Assembly,EA,,,,,,,,,,,,1
+205,MTL,RFM,IB-W12,,I Beam - W12,LF,,,,,,,,,,,,1
+206,MTL,RFM,IB-W14,,I Beam - W14,LF,,,,,,,,,,,,1
+207,MTL,RFM,SHM,,Misc Shims,LS,,,,,,,,,,,,1
+208,PAINT,EXT,DECK,,Deck Coat,GAL,,,,,,,,,,,,1
+209,PAINT,EXT,PRIM,,Primer,GAL,,,,,,,,,,,,1
+210,PIPE,C900,DR14-12,,"12"" X 20' C900 DR14",EA,,,,,,,,,,,,2
+211,PIPE,C900,DR14-4,,"4"" C900 DR14",EA,,,,,,,,,,,,1
+212,PIPE,C900,DR14-6,,"6"" X 20' C900 DR14",EA,,,,,,,,,,,,2
+213,PIPE,C900,DR14-8,,"8"" X 20' C900 DR14",EA,,,,,,,,,,,,1
+214,PIPE,C900,DR18-12,,"12"" X 20' C900 DR18",EA,,,,,,,,,,,,2
+215,PIPE,C900,DR18-6,,"6"" X 20' C900 DR18",EA,,,,,,,,,,,,1
+216,PIPE,COPPER,TKH-.75X20,,"Type K Hard - 3/4"" X 20'",EA,,,,,,,,,,,,1
+217,PIPE,COPPER,TKH-2X20,,"Type K Hard - 2"" X 20'",EA,,,,,,,,,,,,1
+218,PIPE,COPPER,TKH-3X20,,"Type K Hard - 3"" X 20'",EA,,,,,,,,,,,,2
+219,PIPE,COPPER,TKS-1X60,,"Type K Soft - 1"" X 60' Roll",EA,,,,,,,,,,,,2
+220,PIPE,COPPER,TKS-2X60,,"Type K Soft - 2"" X 60' Roll",EA,,,,,,,,,,,,3
+221,PIPE,COPPER,TKT-3X20,,"Type K Soft - 3"" X 20'",ROLL,,,,,,,,,,,,1
+222,PIPE,COPPER,TKS-4X60,,"Type K Soft - 4"" X 60' Roll",EA,,,,,,,,,,,,1
+223,PIPE,HDPE,04DWHDPE,,"4"" X 20' Dual Wall HDPE (ADS N-12)",EA,,,,,,,,,,,,1
+224,PIPE,HDPE,06DWHDPE,,"6"" X 20' Dual Wall HDPE (ADS N-12)",EA,,,,,,,,,,,,2
+225,PIPE,HDPE,08DWHDPE,,"8"" X 20' Dual Wall HDPE (ADS N-12)",EA,,,,,,,,,,,,1
+226,PIPE,HDPE,10DWHDPE,,"10"" X 20' Dual Wall HDPE (ADS N-12)",EA,,,,,,,,,,,,1
+227,PIPE,HDPE,12DWHDPE,,"12"" X 20' Dual Wall HDPE (ADS N-12)",EA,,,,,,,,,,,,2
+228,PIPE,HDPE,18DWHDPE,,"12"" X 20' Dual Wall HDPE (ADS N-12)",EA,,,,,,,,,,,,2
+229,PIPE,HDPE,24DWHDPE,,"24"" X 20' Dual Wall HDPE (ADS N-12)",EA,,,,,,,,,,,,1
+230,PIPE,P-STL,6ST,,"6"" X 10' Steel Pipe",EA,,,,,,,,,,,,1
+231,PIPE,P-STL,6X21ST,,"6"" X 21' Steel Pipe",EA,,,,,,,,,,,,1
+232,PIPE,P-STL,8X4ST,,"8"" X 4' Steel",EA,,,,,,,,,,,,1
+233,PIPE,P-STL,BOL-6-EA,,"6"" Steel Pipe Bolard, EA",EA,,,,,,,,,,,,1
+234,PIPE,PVC,SCH40C-3X1,last visible character sits against the Code column border,"3"" X 10' Sch.40 PVC Conduit",EA,,,,,,,,,,,,1
+235,PIPE,PVC,SCH80-1X20,,"1"" X 20' Schedule 80 PVC",EA,,,,,,,,,,,,1
+236,PIPE,PVC,SCH80-2,,"2"" X 20' Schedule 80 PVC",EA,,,,,,,,,,,,1
+237,PIPE,PVC,SCH80-3X20,,"3"" X 20' Sch 80 PVC",EA,,,,,,,,,,,,1
+238,PIPE,PVC,SDR26-4,,"4"" X 20' SDR 26",EA,,,,,,,,,,,,2
+239,PIPE,PVC,SDR26-6,,"6"" X 20' SDR 26",EA,,,,,,,,,,,,2
+240,PIPE,PVC,SDR26-8,,"8"" X 20' SDR 26",EA,,,,,,,,,,,,1
+241,PIPE,PVC,SDR35-12,,"12"" X 20' SDR 35",EA,,,,,,,,,,,,1
+242,PIPE,PVC,SDR35-18,,"18"" X 20' SDR 35",EA,,,,,,,,,,,20.00,1
+243,PIPE,PVC,SDR35-4,,"4"" X 20' SDR 35",EA,,,,,,,,,,,,2
+244,PIPE,PVC,SDR35-6,,"6"" X 20' SDR 35",EA,,,,,,,,,,,,1
+245,PIPE,PVC,SDR35-8,,"8"" X 20' SDR 35",EA,,,,,,,,,,,,2
+246,PIPE,RCP,RCP-10C3,,"10"" RCP Class III",LF,,,,,,,,,,,,1
+247,PIPE,RCP,RCP-12C5,,"12"" X 8' RCP Class V",EA,,,,,,,12.00,12.00,2.00,IN,8.00,1
+248,PIPE,RCP,RCP-15C3,,"15"" X 8' RCP Class III",EA,,,,,,,15.00,15.00,2.25,IN,8.00,1
+249,PIPE,RCP,RCP-18C3,,"18"" X 8' RCP Class III",EA,,,,,,,18.00,18.00,2.50,IN,8.00,1
+250,PUMP,HOSE,2DCH,,"2"" X 50' Discharge Hose",EA,,,,,,,,,,,,1
+251,PUMP,MQ,MQ-20,,Multiquip ST2037 - 73 GPM,EA,,,,,,,,,,,,1
+252,PUMP,OTH,GTPMP,,Gas Trash Pump,EA,,,,,,,,,,,,1
+253,SAFE,DEWATER,DCD,,Downstream Coffer Dam,EA,,,,,,,,,,,,1
+254,SAFE,DEWATER,UCD,,Upstream Coffer Dam,EA,,,,,,,,,,,,1
+255,SAFE,FALL,WALKBKT,,Walkway Brackets,EA,,,,,,,,,,,,1
+256,SAFE,SHORE,MHB8,,10'x10'x8' Manhole Box (Monthly),EA,,,,,,,,,,,,1
+257,SAFE,SHORE,PJ,,Pump Jack (Monthly),EA,,,,,,,,,,,,1
+258,SAFE,SHORE,SHOREP,,Shore Plug,LS,,,,,,,,,,,,2
+259,SAFE,SHORE,STLPLT,,Steel Plates (Monthly),EA,,,,,,,,,,,,1
+260,SAFE,SIGN,TC-SIGN,,Traffic Control Signs,EA,,,,,,,,,,,,1
+261,SAFE,TC,ABS350,,Absorb 350,EA,,,,,,,,,,,,1
+262,SAFE,TC,TKR-E,,Temp K-Rail (English),LF,,,,,,,,,,,,1
+263,STRCT,WALL,MSE-P,,MSE Pannels,SF,,,,,,,,,,,,1
+264,STRP,THERMO,12X30,,"12""X30' Thermo",EA,,,,,,,,,,,,1
+265,STRP,THERMO,4X30,,"4""X30' Thermo",EA,,,,,,,,,,,,1
+266,UG,CTRL,C10CG,,C-10 Canal Gate,EA,,,,,,,,,,,,1
+267,UG,DRAIN,40NDS6GR,,"NDS 40 6"" Grate, Round, Black",EA,,,,,,,,,,,,1
+268,UG,DRAIN,42SD,,"RCP Class V - 42"" Dia",LF,,,,,,,,,,,,1
+269,UG,DRAIN,9SQG-6,,"9"" Square Grate - 6"" Adapter",EA,,,,,,,,,,,,1
+270,UG,DRAIN,BHG-25.75,,"25-3/4"" Dia. Beehive Inlet Grate & Frame",EA,,,,,,,,,,,,1
+271,UG,DRAIN,RCPFE-12,,"12"" RCP Flared End",EA,,,,,,,,,,,,1
+272,UG,DRAIN,RCPFE-18,,"18"" RCP Flared End",EA,,,,,,,,,,,,1
+273,UG,JOIN,12RBGEPDM,,"12"" RIEBERLOK GASKET; EPDM; FOR C-900 PP/PF",EA,,,,,,,,,,,,1
+274,UG,JOIN,12RBGSBR,,"12"" RIEBERLOK GASKET; SBR; FOR C-900 PP/PF",EA,,,,,,,,,,,,2
+275,UG,JOIN,18CMP,,"18"" CMP To CMP Coupler",EA,,,,,,,,,,,,1
+276,UG,JOIN,18CMP-HDP,last visible character sits against the Code column border,"18"" CMP To HDPE Coupler",EA,,,,,,,,,,,,1
+277,UG,JOIN,6RBGEPDM,,"6"" RIEBERLOK GASKET; EPDM; FOR C-900 PP/PF",EA,,,,,,,,,,,,1
+278,UG,JOIN,6RBGSBR,,"6"" RIEBERLOK GASKET; SBR; FOR C-900 PP/PF",EA,,,,,,,,,,,,1
+279,UG,JOIN,8MHWG,,"8"" Manhole Waterstop Gasket",EA,,,,,,,,,,,,1
+280,UG,JOIN,RCP-12GSK,,"12"" RCP Gasket",EA,,,,,,,,,,,,1
+281,UG,JOIN,RCP-15GSK,,"15"" RCP Gasket",EA,,,,,,,,,,,,1
+282,UG,JOIN,RCP-18GSK,,"18"" RCP Gasket",EA,,,,,,,,,,,,1
+283,UG,MISC,DT-3X1K,,3x1000 Detectable Tape,EA,,,,,,,,,,,,2
+284,UG,MISC,PT2.5K-3K,,3000' 2500lb Tensile Str. Pull Tape,ROLL,,,,,,,,,,,,1
+285,UG,MISC,TBLK,,Thrust Block,EA,,,,,,,,,,,,1
+286,UG,PIPE,1.25SCH80,,"1-1/4"" Schedule 80 PVC",LF,,,,,,,,,,,,2
+287,UG,PIPE,1.5X20TKS,,"1.5"" X 20' Type K Soft",EA,,,,,,,,,,,20.00,1
+288,UG,PIPE,18CMP,,"18"" X 20' Corrugated Metal Pipe",EA,,,,,,,,,,,,1
+289,UG,PIPE,2SCH80,,"Sch 80 (2"")",LF,,,,,,,,,,,,1
+290,UG,PIPE,3.5LB-RCP,,RCP Lube - 3.5 Gal,EA,,,,,,,,,,,,1
+291,UG,PIPE,36INPE,,"36"" X 20' High Density Polyethylene Pipe",EA,,,,,,,,,,,,2
+292,UG,PIPE,3SCH80,,"Sch 80 (3"")",LF,,,,,,,,,,,,1
+293,UG,PIPE,4KC,,"4"" Type K Copper Stub",LF,,,,,,,,,,,,1
+294,UG,PJT,1.5TKCPL,,"1.5"" Type K Coupling",EA,,,,,,,,,,,,1
+295,UG,PJT,90E-6HDPE,,"90 Deg Elbow - 6"" HDPE",EA,,,,,,,,,,,,1
+296,UG,PJT,90E-6SDR35,,"90 Degree Elbow - 6"" SDR35",EA,,,,,,,,,,,,1
+297,UG,PJT,SDR2645-4,,"4"" SDR 26 45° GxG",EA,,,,,,,,,,,,1
+298,UG,PJT,SDR26Y-8X4,,"8""X4"" SDR26 WYE",EA,,,,,,,,,,,,1
+299,UG,PJT,T-6SDR35,,"Tee - 6"" SDR 35",EA,,,,,,,,,,,,1
+300,UG,PUMP,DPS3,,Duplex Pump Station,EA,,,,,,,,,,,,1
+301,UG,PUMP,EPJ,,"2"" Ejector Pump",EA,,,,,,,,,,,,2
+302,UG,STRUC,12X12DI,,12x12 DI,EA,,,,,,,,,,,,2
+303,UG,STRUC,12X6RC,,12x6 Rectangular Culvert,LF,,,,,,,,,,,,1
+304,UG,STRUC,18X18DI,,"18"" X 18"" Drainage Inlet",EA,,,,,,,,,,,,1
+305,UG,STRUC,24X24DI,,"24"" x 24"" Drop Inlet",EA,,,,,,,,,,,,2
+306,UG,STRUC,36X36G,,36x36 Traffic Grate IMP EOO46G,EA,,,,,,,,,,,,1
+307,UG,STRUC,36X36X12T,,TOP 36x36x12 Traff Frame,EA,,,,,,,,,,,,1
+308,UG,STRUC,36X36X36B,,BASE 36x36x36 6W KO,EA,,,,,,,,,,,,1
+309,UG,STRUC,4'MH,,"Manhole, 4' Inner Diameter",EA,,,,,,,,,,,,2
+310,UG,STRUC,4FD,,"4"" Cast Iron Floor Drain with Trap",EA,,,,,,,,,,,,1
+311,UG,STRUC,6'MH,,"Manhole, 6' Inner Diameter",EA,,,,,,,,,,,,1
+312,UG,STRUC,COUT,,Cleanout,EA,,,,,,,,,,,,1
+313,UG,STRUC,DI-36X36,,"36"" X 36"" Drainage Inlet",EA,,,,,,,,,,,,1
+314,UG,STRUC,GI,,Grease Interceptor (precast),EA,,,,,,,,,,,,3
+315,UG,STRUC,GI-5K,,"5,000-Gal Grease Interceptor",EA,,,,,,,,,,,,1
+316,UG,STRUC,GR-3,,"3"" Grade Ring",EA,,,,,,,,,,,,1
+317,UG,STRUC,GR-6,,"6"" Grade Ring",EA,,,,,,,,,,,,1
+318,UG,STRUC,MHEC-48,,"48"" Ecentric Manhole Cone",EA,,,,,,,,,,,,1
+319,UG,STRUC,MHF&C-48,,"48"" Manhole Frame & Cover",EA,,,,,,,,,,,,1
+320,UG,STRUC,SDJB,,Storm Drain Junction Box (SD Junction Box per City),EA,,,,,,,,,,,,1
+321,UG,STRUC,SILVC,,Silva Cells,SF,,,,,,,,,,,,1
+322,UG,STRUC,SWI,,Storm Water Inlet,EA,,,,,,,,,,,,1
+323,UG,STRUC,U52,,Christy U52 Catch Basin + Welded Steel Grate – U52,EA,,,,,,,,,,,,1
+324,UG,VALVES,"1""WM",,"1"" Irrigation Water Meter",EA,,,,,,,,,,,,2
+325,UG,VALVES,"4""WM",,"4"" Domestic Water Meter (Compound)",EA,,,,,,,,,,,,1
+326,UG,VALVES,"4""WV",,"4"" Water Valve (OS&Y Gate Valve)",EA,,,,,,,,,,,,1
+327,UG,VALVES,BFP-DW-2,,"Backflow Preventer - Domestic Water - 2""",EA,,,,,,,,,,,,1
+328,UG,VALVES,BFP-FW-4,,"Backflow Preventer - Fire Water - 4""",EA,,,,,,,,,,,,1
+329,UG,VALVES,BFP-IW-1,,"Backflow Preventer - Irrigation - 1""",EA,,,,,,,,,,,,1
+330,UG,VALVES,BOFF-8,,"8"" Blowoff Assembly",EA,,,,,,,,,,,,1
+331,UG,VALVES,DCDBP,,"4"" 350ADA Double Check Detector Backflow Preventer",EA,,,,,,,,,,,,1
+332,UG,VALVES,DDCV-6,,"6"" Double Detector Check Valve",EA,,,,,,,,,,,,1
+333,UG,VALVES,FDC-4,,"4"" Fire Department Connection",EA,,,,,,,,,,,,1
+334,UG,VALVES,FDC-6,,"6"" Fire Department Connection",EA,,,,,,,,,,,,1
+335,UG,VALVES,GV-12,,"12"" Gate Valve",EA,,,,,,,,,,,,1
+336,UG,VALVES,GV-8,,"8"" Gate Valve",EA,,,,,,,,,,,,1
+337,UG,VALVES,HTS,,Hot Tap with Saddle + Corp Stop (1?),EA,,,,,,,,,,,,1
+338,UG,VALVES,HYDR,,Hydrant Assembly,EA,,,,,,,,,,,,2
+339,UG,VALVES,PIV,,POST INDICATOR VALVE,EA,,,,,,,,,,,,2
+340,UG,VALVES,RPBFPP-4,,"4"" Reduced Pressure Backflow Preventer",EA,,,,,,,,,,,,1
+341,UG,VALVES,RPBFP-6,,"6"" Reduced Pressure Backflow Preventor",EA,,,,,,,,,,,,1
+342,UG,VALVES,SDFMPF-3,,"3"" Storm Drain Force Main Pipe & Fittings",LS,,,,,,,,,,,,1
+343,UG,VALVES,SSCO-4,,"Sanitary Sewer Cleanout - 4""",EA,,,,,,,,,,,,1
+344,UG,VALVES,SSFI-4,,"Sanitary Sewer Flushing Inlet - 4""",EA,,,,,,,,,,,,1
