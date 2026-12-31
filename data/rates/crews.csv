@@ -1,0 +1,17 @@
+group,code,description,assembly,id_no,production_per_day,um
+GRADING,AB,Place & Finish Base,,,,SF
+GRADING,CRB,Curb & Gutter Crew,,,,LF
+GRADING,FBC,Finish Base Curbs,,,,LF
+GRADING,FG,Finish Grading,,,,SF
+GRADING,SUBG,Subgrade,,,,SF
+SUBG,SUBG_L,Subgrade Large Crew,,,,
+UGU,LAY,Lay Crew,,,,
+UGU,UGBF-LG,Underground Backfill - Large,,,"1,000.00",LF
+UGU,UGE-LG,Underground Excavation - Large,,,,
+ZBF&COMP,UGBF-SM,Underground Backfill - Small,,,,
+ZBRC,LDBRC,Lay Down Base Rock Crew,,,"4,500.00",TN
+ZEXC,EXCCREW,Excavation Crew,,,,CY
+ZEXC,PEC,Pipe Excavation Crew,,,480.00,
+ZEXC,SCARIFY,Scarify Crew,,,,SF
+ZEXC,UGE-SM,Utility Excavation - Small,,,,
+ZPC,DD65C,Dd65 Paving Crew,,,"1,000.00",TN

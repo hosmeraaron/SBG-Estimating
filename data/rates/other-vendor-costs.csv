@@ -1,0 +1,74 @@
+index,code,description,vendor_code,vendor_name,unit_cost,last_cost_change
+001,BEH,Buggy Equipment Haul,SUN,Sunbelt Rentals,200.0000,12/17/2025
+002,LEH,Large Equipment Haul,SBG,South Bay Grading,"1,200.0000",10/10/2024
+003,MEH,Medium Equipment Haul,SBG,South Bay Grading,600.0000,10/25/2024
+004,SEH,Small Equipment Haul,SBG,South Bay Grading,450.0000,10/25/2024
+005,TEH,Tiny Equipment Haul,ATS,A Tool Shed,90.0000,11/26/2024
+006,XLEH,Extra Large Equipment Haul,SBG,South Bay Grading,"4,000.0000",
+006,XLEH,Extra Large Equipment Haul,SEQA,Sequoia Civil,"25,000.0000",3/19/2026
+007,SP,Sign Post,D&M,D&M Traffic,110.0000,2/11/2026
+008,B&R,Base & Rover,SBG,South Bay Grading,"5,000.0000",5/26/2025
+009,BLDMDL,Build Model,SBG,South Bay Grading,"5,000.0000",8/29/2025
+010,EPERM,Encroachment Permit,SBG,South Bay Grading,"2,500.0000",10/23/2026
+011,GC,Grade Control,SBG,South Bay Grading,"5,000.0000",5/26/2025
+012,MOB,Lump Sum Mob,SBG,South Bay Grading,"2,200.0000",6/03/2025
+013,PP,Porta Potty,,,550.0000,10/30/2024
+013,PP,Porta Potty,SBG,South Bay Grading,550.0000,10/30/2024
+013,PP,Porta Potty,SEQA,Sequoia Civil,350.0000,2/28/2025
+014,SSLA,Soil Sampling & Lab Analysis,PRLLC,"Pacific Rig, LLC","3,200.0000",12/16/2026
+014,SSLA,Soil Sampling & Lab Analysis,SBG,South Bay Grading,"10,000.0000",12/16/2026
+015,SVYSTK,Survey Staking,GV,Gv Land Surveying,"5,000.0000",12/16/2026
+016,WMTR,Water Meter,SBG,South Bay Grading,500.0000,7/09/2026
+018,CF,Cellular Phone,SEQA,Sequoia Civil,100.0000,6/26/2025
+020,FU,Fuel,SBG,South Bay Grading,20.0000,10/25/2024
+021,HJF,HJ Field,SEQA,Sequoia Civil,60.0000,6/26/2025
+022,L,Motel Room (1 Room Per Night),SBG,South Bay Grading,250.0000,1/15/2026
+025,MISC-OH,Misc Overhead,SBG,South Bay Grading,500.0000,4/15/2026
+027,OR,Office Rent,SBG,South Bay Grading,"2,500.0000",10/10/2024
+028,PL,Pre-Lien,SBG,South Bay Grading,"1,000.0000",6/10/2025
+030,SBG-M,South Bay Grading Managment Support,SBG,South Bay Grading,"5,000.0000",3/06/2025
+031,ST,Small Tools,SBG,South Bay Grading,"10,000.0000",4/16/2025
+031,ST,Small Tools,SEQA,Sequoia Civil,"17,532.0000",6/26/2025
+034,ACDF,Asphalt Dump Fees,AMI,"Argent Materials, Inc.",415.0000,7/29/2025
+034,ACDF,Asphalt Dump Fees,GCON,Granite Construction,200.0000,8/07/2025
+034,ACDF,Asphalt Dump Fees,MMMI,"Martin Marietta Materials, Inc.",50.0000,11/14/2025
+034,ACDF,Asphalt Dump Fees,RGI,REED & GRAHAM INC.,185.0000,9/16/2025
+034,ACDF,Asphalt Dump Fees,SBG,South Bay Grading,200.0000,11/13/2026
+034,ACDF,Asphalt Dump Fees,SCQ,Stevens Creek Quarry,160.0000,10/29/2025
+034,ACDF,Asphalt Dump Fees,TEI-M,Teichert Materials,160.0000,9/16/2025
+034,ACDF,Asphalt Dump Fees,VUL,Vulcan Materials,140.0000,12/07/2026
+035,C1SDF,Class I Soil Dump Fees,PRLLC,"Pacific Rig, LLC","3,510.0000",12/16/2026
+035,C1SDF,Class I Soil Dump Fees,SBG,South Bay Grading,"4,000.0000",12/16/2026
+036,C2SDF,Class II Soil Dump Fees,PRLLC,"Pacific Rig, LLC","1,053.0000",12/16/2026
+036,C2SDF,Class II Soil Dump Fees,SBG,South Bay Grading,"1,000.0000",12/16/2026
+037,GDF,General Dump Fees,SBG,South Bay Grading,500.0000,11/02/2026
+037,GDF,General Dump Fees,SEQA,Sequoia Civil,"1,000.0000",6/25/2025
+038,GENDEL,"Delivery, General",BRYLUM,Berrry Lumber,100.0000,12/30/2025
+038,GENDEL,"Delivery, General",JENI,Jensen Infrastructure,"2,050.0000",9/06/2025
+038,GENDEL,"Delivery, General",NTS,National Trench Saftey,460.0000,10/22/2025
+038,GENDEL,"Delivery, General",OC,Old Castle,"1,105.0000",9/25/2025
+038,GENDEL,"Delivery, General",RGI,REED & GRAHAM INC.,450.0000,10/20/2026
+038,GENDEL,"Delivery, General",SHELTON,"John S Shelton Company, Inc","3,900.0000",9/24/2025
+039,GWDF,Green Waste Dump Fees,SBG,South Bay Grading,460.0000,8/05/2025
+040,PCCDF,Concrete Dump Fees,AMI,"Argent Materials, Inc.",215.0000,7/29/2025
+040,PCCDF,Concrete Dump Fees,DONCC,Don Chapin Company,50.0000,5/18/2026
+040,PCCDF,Concrete Dump Fees,MMMI,"Martin Marietta Materials, Inc.",200.0000,10/20/2026
+040,PCCDF,Concrete Dump Fees,SCQ,Stevens Creek Quarry,160.0000,10/29/2025
+040,PCCDF,Concrete Dump Fees,VUL,Vulcan Materials,140.0000,12/07/2026
+041,PCCRTN,Concrete Partial Return Fee,AAC,A&A Concrete,50.0000,9/29/2025
+041,PCCRTN,Concrete Partial Return Fee,CMX,Cemex,250.0000,8/29/2025
+041,PCCRTN,Concrete Partial Return Fee,SBG,South Bay Grading,200.0000,10/09/2026
+042,RCPD,RCP Delivery,OC,Old Castle,"1,275.0000",7/15/2025
+043,SDF,Soil Dump Fees,PRLLC,"Pacific Rig, LLC",150.0000,12/16/2026
+043,SDF,Soil Dump Fees,SBG,South Bay Grading,150.0000,2/19/2026
+044,STLD,Short Load,CMX,Cemex,200.0000,8/29/2025
+044,STLD,Short Load,CVC,Central Valley Concrete,200.0000,10/09/2026
+044,STLD,Short Load,SBG,South Bay Grading,250.0000,7/10/2025
+045,STRPSF,Strippings Dump Fees,PRLLC,"Pacific Rig, LLC",395.0000,12/16/2026
+045,STRPSF,Strippings Dump Fees,SBG,South Bay Grading,150.0000,10/29/2026
+046,SWDF,Solid Waste Dump Fees,RG-M,ReGen Monterey,"1,508.0000",5/18/2026
+047,LKR,Load K-Rail,SEQA,Sequoia Civil,"8,000.0000",6/25/2025
+048,CHL,Disinfect,SBG,South Bay Grading,"1,500.0000",6/10/2025
+070,COMPTST,Compaction Testing,SBG,South Bay Grading,"5,000.0000",12/16/2026
+167,PUSET,Pump Setup,SBG,South Bay Grading,"4,000.0000",6/09/2025
+169,TRP,5-Foot by 10-Foot Steel Crossing Road Plate,SBG,South Bay Grading,20.0000,7/15/2025
