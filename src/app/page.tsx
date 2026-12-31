@@ -1,11 +1,12 @@
 import Link from "next/link";
 import { AppShell } from "@/components/AppShell";
 import { sql } from "@/lib/db";
+import { pageIsSignedIn } from "@/lib/page-viewer";
 
 export const dynamic = "force-dynamic";
 
 const tiles = [
-  { href: "/jobs", title: "Jobs", detail: "Open, create, and identify a job" },
+  { href: "/jobs", title: "Jobs", detail: "Open a job and review its details" },
   { href: "/jobs", title: "Job Information", detail: "Bid date, estimator, status, office" },
   { href: "/tables/materials", title: "Materials", detail: "Materials and vendor costs" },
   { href: "/tables/labor", title: "Labor", detail: "Labor and labor-area rates" },
@@ -27,6 +28,9 @@ const tiles = [
 ];
 
 export default async function DashboardPage() {
+  if (!(await pageIsSignedIn())) {
+    return <p>Sign in to open the estimating app.</p>;
+  }
   const imports = await sql<{ table_name: string; row_count: number }>(
     "select table_name, row_count from import_log order by table_name",
   );

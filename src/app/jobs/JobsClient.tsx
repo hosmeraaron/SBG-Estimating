@@ -36,32 +36,9 @@ export function JobsClient() {
     void load();
   }, []);
 
-  async function createJob() {
-    const response = await fetch("/api/jobs", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        job_number: "",
-        description: "New job",
-        job_status: "ACTIVE",
-        company_office: "SBG",
-        company_office_name: "South Bay Grading",
-      }),
-    });
-    if (!response.ok) {
-      setError("Could not create a job.");
-      return;
-    }
-    const data = (await response.json()) as { job: Job };
-    window.location.href = `/jobs/${data.job.id}`;
-  }
-
   return (
     <div>
       <div className="toolbar">
-        <button className="btn primary" type="button" onClick={() => void createJob()}>
-          New job
-        </button>
         <span className="meta">{jobs.length} jobs</span>
         {error ? <span className="status-err">{error}</span> : null}
       </div>

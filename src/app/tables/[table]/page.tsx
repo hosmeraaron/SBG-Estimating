@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import { AppShell } from "@/components/AppShell";
 import { tableByKey } from "@/lib/catalog";
+import { pageIsSignedIn } from "@/lib/page-viewer";
 import { TableWorkspace } from "./TableWorkspace";
 
 export const dynamic = "force-dynamic";
@@ -10,6 +11,9 @@ export default async function TablePage({
 }: {
   params: Promise<{ table: string }>;
 }) {
+  if (!(await pageIsSignedIn())) {
+    return <p>Sign in to open the estimating app.</p>;
+  }
   const { table: key } = await params;
   const table = tableByKey(key);
   if (!table || table.parentKey) notFound();

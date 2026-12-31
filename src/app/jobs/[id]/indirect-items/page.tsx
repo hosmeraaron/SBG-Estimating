@@ -1,6 +1,7 @@
 import { AppShell } from "@/components/AppShell";
 import { JobNav } from "@/components/JobNav";
 import { JobLines } from "@/components/JobLines";
+import { pageIsSignedIn } from "@/lib/page-viewer";
 
 const columns = [
   { key: "item", label: "Item" },
@@ -18,6 +19,9 @@ export default async function IndirectItemsPage({
 }: {
   params: Promise<{ id: string }>;
 }) {
+  if (!(await pageIsSignedIn())) {
+    return <p>Sign in to open the estimating app.</p>;
+  }
   const { id } = await params;
   return (
     <AppShell title="Indirect Items" subtitle="Indirect costs stored on this job.">

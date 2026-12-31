@@ -21,7 +21,6 @@ const fields: Array<[string, string]> = [
 
 export function JobInformationForm({ jobId }: { jobId: string }) {
   const [job, setJob] = useState<Record<string, string> | null>(null);
-  const [status, setStatus] = useState("");
   const [error, setError] = useState("");
 
   useEffect(() => {
@@ -34,23 +33,6 @@ export function JobInformationForm({ jobId }: { jobId: string }) {
       .catch(() => setError("Could not load the job."));
   }, [jobId]);
 
-  async function save() {
-    if (!job) return;
-    setStatus("Saving…");
-    const response = await fetch(`/api/jobs/${jobId}`, {
-      method: "PATCH",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(job),
-    });
-    if (!response.ok) {
-      setError("Save failed.");
-      setStatus("");
-      return;
-    }
-    setError("");
-    setStatus("Saved");
-  }
-
   if (!job) return <p className="meta">{error || "Loading job…"}</p>;
 
   return (
@@ -59,21 +41,11 @@ export function JobInformationForm({ jobId }: { jobId: string }) {
         {fields.map(([key, label]) => (
           <div className="field" key={key} style={key === "description" ? { gridColumn: "1 / -1" } : undefined}>
             <label htmlFor={key}>{label}</label>
-            <input
-              id={key}
-              value={job[key] ?? ""}
-              onChange={(event) => setJob({ ...job, [key]: event.target.value })}
-            />
+            <input id={key} value={job[key] ?? ""} readOnly />
           </div>
         ))}
       </div>
-      <div className="toolbar" style={{ marginTop: 14 }}>
-        <button className="btn primary" type="button" onClick={() => void save()}>
-          Save job information
-        </button>
-        {status ? <span className="status-ok">{status}</span> : null}
-        {error ? <span className="status-err">{error}</span> : null}
-      </div>
+      {error ? <p className="status-err">{error}</p> : null}
     </div>
   );
 }

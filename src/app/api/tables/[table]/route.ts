@@ -1,15 +1,19 @@
-import { NextResponse } from "next/server";
 import { quoteIdent, tableByKey } from "@/lib/catalog";
 import { sql } from "@/lib/db";
+import { rejectWrite } from "@/lib/read-only";
+import { privateJson, requireTeammate } from "@/lib/viewer";
 
 export const dynamic = "force-dynamic";
 
 type Ctx = { params: Promise<{ table: string }> };
 
 export async function GET(request: Request, context: Ctx) {
+  const viewer = await requireTeammate(request);
+  if (viewer instanceof Response) return viewer;
+
   const { table: key } = await context.params;
   const table = tableByKey(key);
-  if (!table) return NextResponse.json({ error: "Unknown table" }, { status: 404 });
+  if (!table) return privateJson({ error: "Unknown table" }, 404);
 
   const url = new URL(request.url);
   const q = url.searchParams.get("q")?.trim() ?? "";
@@ -38,7 +42,7 @@ export async function GET(request: Request, context: Ctx) {
   const countRows = await sql<{ count: string }>(
     `select count(*)::text as count from ${quoteIdent(table.key)}`,
   );
-  return NextResponse.json({
+  return privateJson({
     table: table.key,
     label: table.label,
     columns: table.columns,
@@ -47,20 +51,8 @@ export async function GET(request: Request, context: Ctx) {
   });
 }
 
-export async function POST(request: Request, context: Ctx) {
-  const { table: key } = await context.params;
-  const table = tableByKey(key);
-  if (!table) return NextResponse.json({ error: "Unknown table" }, { status: 404 });
-  const body = (await request.json()) as Record<string, unknown>;
-  const columns = table.columns.map((column) => column.key);
-  const values = columns.map((column) =>
-    typeof body[column] === "string" ? body[column] : "",
-  );
-  const inserted = await sql<Record<string, string | number>>(
-    `insert into ${quoteIdent(table.key)} (${columns.map(quoteIdent).join(", ")})
-     values (${values.map((_, index) => `$${index + 1}`).join(", ")})
-     returning id, ${columns.map(quoteIdent).join(", ")}`,
-    values,
-  );
-  return NextResponse.json({ row: inserted[0] });
+export async function POST(request: Request) {
+  const viewer = await requireTeammate(request);
+  if (viewer instanceof Response) return viewer;
+  return rejectWrite();
 }

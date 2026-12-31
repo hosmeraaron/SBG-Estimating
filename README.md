@@ -1,6 +1,6 @@
 # South Bay Grading Estimating
 
-First usable estimating app for South Bay Grading. Company rate tables are imported from the captured CSV files in `data/rates`. Blank cells stay blank.
+First usable estimating app for South Bay Grading. Company rate tables are imported from the captured CSV files in `data/rates`. Blank cells stay blank. The shared view is read-only: screens and rates can be opened, and the app rejects adds, edits, deletes, and imports.
 
 ## Run
 

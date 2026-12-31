@@ -1,6 +1,7 @@
 import { AppShell } from "@/components/AppShell";
 import { JobNav } from "@/components/JobNav";
 import { JobLines } from "@/components/JobLines";
+import { pageIsSignedIn } from "@/lib/page-viewer";
 
 const columns = [
   { key: "item", label: "Item" },
@@ -14,6 +15,9 @@ const columns = [
 ];
 
 export default async function BidItemsPage({ params }: { params: Promise<{ id: string }> }) {
+  if (!(await pageIsSignedIn())) {
+    return <p>Sign in to open the estimating app.</p>;
+  }
   const { id } = await params;
   return (
     <AppShell title="Bid Items" subtitle="Estimated costs and bid prices for this job.">
@@ -22,7 +26,7 @@ export default async function BidItemsPage({ params }: { params: Promise<{ id: s
         jobId={id}
         kind="bid-items"
         columns={columns}
-        note="No bid-item lines were captured as a rate file. Add the job lines here. Company material, labor, and equipment rates stay in the company tables."
+        note="No bid-item lines were captured as a rate file, so this grid is empty. Company material, labor, and equipment rates stay in the company tables."
       />
     </AppShell>
   );
