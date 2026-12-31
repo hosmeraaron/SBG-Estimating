@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { AppShell } from "@/components/AppShell";
 import { sql } from "@/lib/db";
+import { pageIsSignedIn } from "@/lib/page-viewer";
 
 export const dynamic = "force-dynamic";
 
@@ -27,6 +28,9 @@ const tiles = [
 ];
 
 export default async function DashboardPage() {
+  if (!(await pageIsSignedIn())) {
+    return <p>Sign in to open the estimating app.</p>;
+  }
   const imports = await sql<{ table_name: string; row_count: number }>(
     "select table_name, row_count from import_log order by table_name",
   );

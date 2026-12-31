@@ -1,6 +1,6 @@
-import { NextResponse } from "next/server";
 import { sql } from "@/lib/db";
 import { formatAmount, parseAmount } from "@/lib/jobs";
+import { privateJson, requireTeammate } from "@/lib/viewer";
 
 export const dynamic = "force-dynamic";
 
@@ -26,11 +26,14 @@ function sumField(rows: Array<Record<string, string>>, field: string): {
   return { total, counted, skipped };
 }
 
-export async function GET(_request: Request, context: Ctx) {
+export async function GET(request: Request, context: Ctx) {
+  const viewer = await requireTeammate(request);
+  if (viewer instanceof Response) return viewer;
+
   const { id } = await context.params;
   const jobId = Number(id);
   if (!Number.isInteger(jobId) || jobId < 1) {
-    return NextResponse.json({ error: "Invalid id" }, { status: 400 });
+    return privateJson({ error: "Invalid id" }, 400);
   }
   const bid = await sql<Record<string, string>>(
     "select total_cost, bid_total from bid_items where job_id = $1",
@@ -56,7 +59,7 @@ export async function GET(_request: Request, context: Ctx) {
   const subCost = sumField(subs, "total_cost");
   const subBid = sumField(subs, "listed_bid_amount");
 
-  return NextResponse.json({
+  return privateJson({
     bidItems: bid.length,
     indirectItems: indirect.length,
     prorateItems: prorate.length,

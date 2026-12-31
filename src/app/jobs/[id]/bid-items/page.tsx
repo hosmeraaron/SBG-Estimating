@@ -1,6 +1,7 @@
 import { AppShell } from "@/components/AppShell";
 import { JobNav } from "@/components/JobNav";
 import { JobLines } from "@/components/JobLines";
+import { pageIsSignedIn } from "@/lib/page-viewer";
 
 const columns = [
   { key: "item", label: "Item" },
@@ -14,6 +15,9 @@ const columns = [
 ];
 
 export default async function BidItemsPage({ params }: { params: Promise<{ id: string }> }) {
+  if (!(await pageIsSignedIn())) {
+    return <p>Sign in to open the estimating app.</p>;
+  }
   const { id } = await params;
   return (
     <AppShell title="Bid Items" subtitle="Estimated costs and bid prices for this job.">
